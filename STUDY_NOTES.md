@@ -860,3 +860,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-09-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-09` (test cases for boundary numeric inputs).
 
+### 2D matrix transpose & boundary walk (boundary test cases)
+
+- **Date:** 2026-08-18
+- **Area:** `dsa/matrix`
+- **Focus:** Applied boundary test cases review covering 2d matrix transpose & boundary walk.
+
