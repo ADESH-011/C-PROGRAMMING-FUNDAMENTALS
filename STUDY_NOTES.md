@@ -896,3 +896,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied boundary test cases review covering singly linked list pointer updates.
 
+### Array-backed stack push/pop guards (GDB inspection commands)
+
+- **Date:** 2026-08-18
+- **Area:** `dsa/stack`
+- **Focus:** Applied GDB inspection commands review covering array-backed stack push/pop guards.
+
