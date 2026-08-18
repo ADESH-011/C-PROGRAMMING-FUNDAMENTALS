@@ -884,3 +884,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied time/space analysis review covering selection, insertion & merge sort traces.
 
+### In-place string reversal & trimming (time/space analysis)
+
+- **Date:** 2026-08-18
+- **Area:** `dsa/strings`
+- **Focus:** Applied time/space analysis review covering in-place string reversal & trimming.
+
