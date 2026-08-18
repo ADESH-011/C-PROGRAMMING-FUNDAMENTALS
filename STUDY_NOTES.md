@@ -866,3 +866,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied boundary test cases review covering 2d matrix transpose & boundary walk.
 
+### Struct padding & alignment checks (readability notes)
+
+- **Date:** 2026-08-18
+- **Area:** `sys/structs`
+- **Focus:** Applied readability notes review covering struct padding & alignment checks.
+
