@@ -926,3 +926,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied undefined-behavior checklist review covering bitmask flag extraction & shifting.
 
+### Bitmask flag extraction & shifting (GDB inspection commands)
+
+- **Date:** 2026-08-19
+- **Area:** `sys/bitwise`
+- **Focus:** Applied GDB inspection commands review covering bitmask flag extraction & shifting.
+
