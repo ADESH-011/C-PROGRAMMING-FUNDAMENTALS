@@ -14,3 +14,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-06-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `PROJECT-06`: empty input, boundary lengths, and clean return codes.
 
+## PROJECT-05 common C pitfalls
+
+- **Date:** 2026-08-19
+- **Topic:** `project-05-pitfalls`
+- **Note:** Captured common mistakes seen in `PROJECT-05` regarding file persistence edge cases on empty files and how to diagnose them with `-g` and sanitizers.
+
