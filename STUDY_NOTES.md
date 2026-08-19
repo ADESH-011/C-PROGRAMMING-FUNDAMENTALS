@@ -8,3 +8,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-10-review`
 - **Note:** Documented walkthrough checklist for `PROJECT-10` focusing on refactoring duplicate parsing logic and clean `-Wall -Wextra` builds.
 
+## PROJECT-06 edge-case checklist
+
+- **Date:** 2026-08-19
+- **Topic:** `project-06-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `PROJECT-06`: empty input, boundary lengths, and clean return codes.
+
