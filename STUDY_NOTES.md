@@ -932,3 +932,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied GDB inspection commands review covering bitmask flag extraction & shifting.
 
+### Leak & uninitialized-read checklists (undefined-behavior checklist)
+
+- **Date:** 2026-08-19
+- **Area:** `qa/valgrind`
+- **Focus:** Applied undefined-behavior checklist review covering leak & uninitialized-read checklists.
+
