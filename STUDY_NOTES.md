@@ -902,3 +902,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied GDB inspection commands review covering array-backed stack push/pop guards.
 
+### 2D matrix transpose & boundary walk (undefined-behavior checklist)
+
+- **Date:** 2026-08-19
+- **Area:** `dsa/matrix`
+- **Focus:** Applied undefined-behavior checklist review covering 2d matrix transpose & boundary walk.
+
