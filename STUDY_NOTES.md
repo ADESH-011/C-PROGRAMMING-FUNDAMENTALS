@@ -950,3 +950,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied overflow & NULL guards review covering binary search lower/upper bounds.
 
+### Binary search lower/upper bounds (memory layout & locality)
+
+- **Date:** 2026-08-22
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied memory layout & locality review covering binary search lower/upper bounds.
+
