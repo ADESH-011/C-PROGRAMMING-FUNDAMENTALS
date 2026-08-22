@@ -956,3 +956,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied memory layout & locality review covering binary search lower/upper bounds.
 
+### Leak & uninitialized-read checklists (reference summary)
+
+- **Date:** 2026-08-22
+- **Area:** `qa/valgrind`
+- **Focus:** Applied reference summary review covering leak & uninitialized-read checklists.
+
