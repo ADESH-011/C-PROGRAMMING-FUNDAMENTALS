@@ -962,3 +962,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied reference summary review covering leak & uninitialized-read checklists.
 
+### Array-backed stack push/pop guards (undefined-behavior checklist)
+
+- **Date:** 2026-08-22
+- **Area:** `dsa/stack`
+- **Focus:** Applied undefined-behavior checklist review covering array-backed stack push/pop guards.
+
