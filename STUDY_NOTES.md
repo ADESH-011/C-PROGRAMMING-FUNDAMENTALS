@@ -938,3 +938,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied undefined-behavior checklist review covering leak & uninitialized-read checklists.
 
+### Circular queue wraparound arithmetic (memory layout & locality)
+
+- **Date:** 2026-08-22
+- **Area:** `dsa/queue`
+- **Focus:** Applied memory layout & locality review covering circular queue wraparound arithmetic.
+
