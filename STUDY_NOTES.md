@@ -944,3 +944,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied memory layout & locality review covering circular queue wraparound arithmetic.
 
+### Binary search lower/upper bounds (overflow & NULL guards)
+
+- **Date:** 2026-08-22
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied overflow & NULL guards review covering binary search lower/upper bounds.
+
