@@ -1010,3 +1010,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied time/space analysis review covering struct padding & alignment checks.
 
+### Command-line argv/strtol validation (concept comparison table)
+
+- **Date:** 2026-08-24
+- **Area:** `sys/cli`
+- **Focus:** Applied concept comparison table review covering command-line argv/strtol validation.
+
