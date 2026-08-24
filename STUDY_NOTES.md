@@ -998,3 +998,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied concept comparison table review covering circular queue wraparound arithmetic.
 
+### Clean -Wall -Wextra -Wpedantic passes (GDB inspection commands)
+
+- **Date:** 2026-08-24
+- **Area:** `qa/warnings`
+- **Focus:** Applied GDB inspection commands review covering clean -wall -wextra -wpedantic passes.
+
