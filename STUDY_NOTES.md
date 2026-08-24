@@ -974,3 +974,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied helper extraction notes review covering 2d matrix transpose & boundary walk.
 
+### Command-line argv/strtol validation (reference summary)
+
+- **Date:** 2026-08-24
+- **Area:** `sys/cli`
+- **Focus:** Applied reference summary review covering command-line argv/strtol validation.
+
