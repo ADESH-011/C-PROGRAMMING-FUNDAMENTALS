@@ -1004,3 +1004,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied GDB inspection commands review covering clean -wall -wextra -wpedantic passes.
 
+### Struct padding & alignment checks (time/space analysis)
+
+- **Date:** 2026-08-24
+- **Area:** `sys/structs`
+- **Focus:** Applied time/space analysis review covering struct padding & alignment checks.
+
