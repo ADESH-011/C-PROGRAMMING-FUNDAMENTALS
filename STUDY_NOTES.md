@@ -1016,3 +1016,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied concept comparison table review covering command-line argv/strtol validation.
 
+### Circular queue wraparound arithmetic (time/space analysis)
+
+- **Date:** 2026-08-24
+- **Area:** `dsa/queue`
+- **Focus:** Applied time/space analysis review covering circular queue wraparound arithmetic.
+
