@@ -992,3 +992,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied dry-run trace example review covering selection, insertion & merge sort traces.
 
+### Circular queue wraparound arithmetic (concept comparison table)
+
+- **Date:** 2026-08-24
+- **Area:** `dsa/queue`
+- **Focus:** Applied concept comparison table review covering circular queue wraparound arithmetic.
+
