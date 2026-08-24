@@ -968,3 +968,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied undefined-behavior checklist review covering array-backed stack push/pop guards.
 
+### 2D matrix transpose & boundary walk (helper extraction notes)
+
+- **Date:** 2026-08-24
+- **Area:** `dsa/matrix`
+- **Focus:** Applied helper extraction notes review covering 2d matrix transpose & boundary walk.
+
