@@ -986,3 +986,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied helper extraction notes review covering in-place string reversal & trimming.
 
+### Selection, insertion & merge sort traces (dry-run trace example)
+
+- **Date:** 2026-08-24
+- **Area:** `dsa/sorting`
+- **Focus:** Applied dry-run trace example review covering selection, insertion & merge sort traces.
+
