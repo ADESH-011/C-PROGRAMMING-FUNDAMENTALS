@@ -1052,3 +1052,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied overflow & NULL guards review covering selection, insertion & merge sort traces.
 
+### Binary search lower/upper bounds (boundary test cases)
+
+- **Date:** 2026-08-27
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied boundary test cases review covering binary search lower/upper bounds.
+
