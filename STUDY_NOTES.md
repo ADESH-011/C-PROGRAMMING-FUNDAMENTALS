@@ -1046,3 +1046,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied undefined-behavior checklist review covering struct padding & alignment checks.
 
+### Selection, insertion & merge sort traces (overflow & NULL guards)
+
+- **Date:** 2026-08-27
+- **Area:** `dsa/sorting`
+- **Focus:** Applied overflow & NULL guards review covering selection, insertion & merge sort traces.
+
