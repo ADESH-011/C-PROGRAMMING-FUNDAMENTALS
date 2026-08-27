@@ -1034,3 +1034,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied header prototype contract review covering array rotation & reversal.
 
+### In-place string reversal & trimming (undefined-behavior checklist)
+
+- **Date:** 2026-08-27
+- **Area:** `dsa/strings`
+- **Focus:** Applied undefined-behavior checklist review covering in-place string reversal & trimming.
+
