@@ -1028,3 +1028,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied boundary test cases review covering command-line argv/strtol validation.
 
+### Array rotation & reversal (header prototype contract)
+
+- **Date:** 2026-08-27
+- **Area:** `dsa/arrays`
+- **Focus:** Applied header prototype contract review covering array rotation & reversal.
+
