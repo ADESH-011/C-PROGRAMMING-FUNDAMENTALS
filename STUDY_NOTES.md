@@ -1040,3 +1040,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied undefined-behavior checklist review covering in-place string reversal & trimming.
 
+### Struct padding & alignment checks (undefined-behavior checklist)
+
+- **Date:** 2026-08-27
+- **Area:** `sys/structs`
+- **Focus:** Applied undefined-behavior checklist review covering struct padding & alignment checks.
+
