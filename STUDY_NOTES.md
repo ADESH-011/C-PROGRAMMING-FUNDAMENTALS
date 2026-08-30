@@ -1076,3 +1076,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied undefined-behavior checklist review covering selection, insertion & merge sort traces.
 
+### Circular queue wraparound arithmetic (reference summary)
+
+- **Date:** 2026-08-30
+- **Area:** `dsa/queue`
+- **Focus:** Applied reference summary review covering circular queue wraparound arithmetic.
+
