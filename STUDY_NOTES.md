@@ -1070,3 +1070,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied overflow & NULL guards review covering buffered fread/fwrite error handling.
 
+### Selection, insertion & merge sort traces (undefined-behavior checklist)
+
+- **Date:** 2026-08-30
+- **Area:** `dsa/sorting`
+- **Focus:** Applied undefined-behavior checklist review covering selection, insertion & merge sort traces.
+
