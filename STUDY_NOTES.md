@@ -1082,3 +1082,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied reference summary review covering circular queue wraparound arithmetic.
 
+### Struct padding & alignment checks (GDB inspection commands)
+
+- **Date:** 2026-08-30
+- **Area:** `sys/structs`
+- **Focus:** Applied GDB inspection commands review covering struct padding & alignment checks.
+
