@@ -1064,3 +1064,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied helper extraction notes review covering leak & uninitialized-read checklists.
 
+### Buffered fread/fwrite error handling (overflow & NULL guards)
+
+- **Date:** 2026-08-30
+- **Area:** `sys/file-io`
+- **Focus:** Applied overflow & NULL guards review covering buffered fread/fwrite error handling.
+
