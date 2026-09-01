@@ -1124,3 +1124,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied GDB inspection commands review covering singly linked list pointer updates.
 
+### Heap allocation & cleanup path audits (overflow & NULL guards)
+
+- **Date:** 2026-09-01
+- **Area:** `sys/malloc`
+- **Focus:** Applied overflow & NULL guards review covering heap allocation & cleanup path audits.
+
