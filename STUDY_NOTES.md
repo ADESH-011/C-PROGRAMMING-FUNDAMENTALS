@@ -1118,3 +1118,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied overflow & NULL guards review covering clean -wall -wextra -wpedantic passes.
 
+### Singly linked list pointer updates (GDB inspection commands)
+
+- **Date:** 2026-09-01
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied GDB inspection commands review covering singly linked list pointer updates.
+
