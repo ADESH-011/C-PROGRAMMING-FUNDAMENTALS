@@ -1088,3 +1088,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied GDB inspection commands review covering struct padding & alignment checks.
 
+### Binary search lower/upper bounds (header prototype contract)
+
+- **Date:** 2026-09-01
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied header prototype contract review covering binary search lower/upper bounds.
+
