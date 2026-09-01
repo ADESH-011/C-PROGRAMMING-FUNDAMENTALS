@@ -1106,3 +1106,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied GDB inspection commands review covering heap allocation & cleanup path audits.
 
+### Clean -Wall -Wextra -Wpedantic passes (time/space analysis)
+
+- **Date:** 2026-09-01
+- **Area:** `qa/warnings`
+- **Focus:** Applied time/space analysis review covering clean -wall -wextra -wpedantic passes.
+
