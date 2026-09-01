@@ -1112,3 +1112,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied time/space analysis review covering clean -wall -wextra -wpedantic passes.
 
+### Clean -Wall -Wextra -Wpedantic passes (overflow & NULL guards)
+
+- **Date:** 2026-09-01
+- **Area:** `qa/warnings`
+- **Focus:** Applied overflow & NULL guards review covering clean -wall -wextra -wpedantic passes.
+
