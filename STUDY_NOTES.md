@@ -1100,3 +1100,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied overflow & NULL guards review covering struct padding & alignment checks.
 
+### Heap allocation & cleanup path audits (GDB inspection commands)
+
+- **Date:** 2026-09-01
+- **Area:** `sys/malloc`
+- **Focus:** Applied GDB inspection commands review covering heap allocation & cleanup path audits.
+
