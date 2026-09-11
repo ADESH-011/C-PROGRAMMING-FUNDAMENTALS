@@ -38,3 +38,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `stdint-types`
 - **Note:** Use `int32_t`, `uint64_t`, and `size_t` from `<stdint.h>`/`<stddef.h>` when exact width or non-negative indexing matters.
 
+## Signed vs unsigned overflow rules
+
+- **Date:** 2026-09-11
+- **Topic:** `integer-overflow`
+- **Note:** Unsigned overflow wraps modulo 2^N cleanly; signed integer overflow is undefined behavior and should be guarded before arithmetic.
+
