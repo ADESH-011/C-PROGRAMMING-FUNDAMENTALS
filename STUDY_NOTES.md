@@ -20,3 +20,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-05-pitfalls`
 - **Note:** Captured common mistakes seen in `PROJECT-05` regarding file persistence edge cases on empty files and how to diagnose them with `-g` and sanitizers.
 
+## CH-09-Strings common C pitfalls
+
+- **Date:** 2026-09-11
+- **Topic:** `ch-09-strings-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-09-Strings` regarding manual strlen, strcmp, and whitespace trimming and how to diagnose them with `-g` and sanitizers.
+
