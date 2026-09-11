@@ -32,3 +32,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-03-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `PROJECT-03`: empty input, boundary lengths, and clean return codes.
 
+## Fixed-width integer types
+
+- **Date:** 2026-09-11
+- **Topic:** `stdint-types`
+- **Note:** Use `int32_t`, `uint64_t`, and `size_t` from `<stdint.h>`/`<stddef.h>` when exact width or non-negative indexing matters.
+
