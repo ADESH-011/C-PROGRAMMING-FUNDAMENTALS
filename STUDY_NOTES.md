@@ -26,3 +26,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-09-strings-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-09-Strings` regarding manual strlen, strcmp, and whitespace trimming and how to diagnose them with `-g` and sanitizers.
 
+## PROJECT-03 edge-case checklist
+
+- **Date:** 2026-09-11
+- **Topic:** `project-03-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `PROJECT-03`: empty input, boundary lengths, and clean return codes.
+
