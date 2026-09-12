@@ -1142,3 +1142,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied overflow & NULL guards review covering in-place string reversal & trimming.
 
+### Bitmask flag extraction & shifting (empty/single-element checks)
+
+- **Date:** 2026-09-12
+- **Area:** `sys/bitwise`
+- **Focus:** Applied empty/single-element checks review covering bitmask flag extraction & shifting.
+
