@@ -1148,3 +1148,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied empty/single-element checks review covering bitmask flag extraction & shifting.
 
+### Heap allocation & cleanup path audits (reference summary)
+
+- **Date:** 2026-09-12
+- **Area:** `sys/malloc`
+- **Focus:** Applied reference summary review covering heap allocation & cleanup path audits.
+
