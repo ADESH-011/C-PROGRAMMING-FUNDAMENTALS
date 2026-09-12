@@ -1136,3 +1136,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied concept comparison table review covering selection, insertion & merge sort traces.
 
+### In-place string reversal & trimming (overflow & NULL guards)
+
+- **Date:** 2026-09-12
+- **Area:** `dsa/strings`
+- **Focus:** Applied overflow & NULL guards review covering in-place string reversal & trimming.
+
