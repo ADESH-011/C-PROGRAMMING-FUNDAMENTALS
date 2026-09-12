@@ -1130,3 +1130,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied overflow & NULL guards review covering heap allocation & cleanup path audits.
 
+### Selection, insertion & merge sort traces (concept comparison table)
+
+- **Date:** 2026-09-12
+- **Area:** `dsa/sorting`
+- **Focus:** Applied concept comparison table review covering selection, insertion & merge sort traces.
+
