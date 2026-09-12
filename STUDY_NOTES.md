@@ -1154,3 +1154,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied reference summary review covering heap allocation & cleanup path audits.
 
+### Buffered fread/fwrite error handling (boundary test cases)
+
+- **Date:** 2026-09-12
+- **Area:** `sys/file-io`
+- **Focus:** Applied boundary test cases review covering buffered fread/fwrite error handling.
+
