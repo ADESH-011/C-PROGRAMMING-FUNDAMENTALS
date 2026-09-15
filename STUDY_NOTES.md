@@ -1160,3 +1160,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied boundary test cases review covering buffered fread/fwrite error handling.
 
+### Circular queue wraparound arithmetic (undefined-behavior checklist)
+
+- **Date:** 2026-09-15
+- **Area:** `dsa/queue`
+- **Focus:** Applied undefined-behavior checklist review covering circular queue wraparound arithmetic.
+
