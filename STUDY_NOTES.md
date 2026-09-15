@@ -1208,3 +1208,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied memory layout & locality review covering heap allocation & cleanup path audits.
 
+### Heap allocation & cleanup path audits (dry-run trace example)
+
+- **Date:** 2026-09-15
+- **Area:** `sys/malloc`
+- **Focus:** Applied dry-run trace example review covering heap allocation & cleanup path audits.
+
