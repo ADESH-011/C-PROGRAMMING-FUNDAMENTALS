@@ -1232,3 +1232,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied undefined-behavior checklist review covering command-line argv/strtol validation.
 
+### Buffered fread/fwrite error handling (helper extraction notes)
+
+- **Date:** 2026-09-15
+- **Area:** `sys/file-io`
+- **Focus:** Applied helper extraction notes review covering buffered fread/fwrite error handling.
+
