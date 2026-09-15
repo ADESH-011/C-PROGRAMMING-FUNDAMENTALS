@@ -1178,3 +1178,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied empty/single-element checks review covering leak & uninitialized-read checklists.
 
+### Heap allocation & cleanup path audits (time/space analysis)
+
+- **Date:** 2026-09-15
+- **Area:** `sys/malloc`
+- **Focus:** Applied time/space analysis review covering heap allocation & cleanup path audits.
+
