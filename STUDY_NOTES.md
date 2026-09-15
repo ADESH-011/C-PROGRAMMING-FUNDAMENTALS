@@ -1172,3 +1172,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied overflow & NULL guards review covering 2d matrix transpose & boundary walk.
 
+### Leak & uninitialized-read checklists (empty/single-element checks)
+
+- **Date:** 2026-09-15
+- **Area:** `qa/valgrind`
+- **Focus:** Applied empty/single-element checks review covering leak & uninitialized-read checklists.
+
