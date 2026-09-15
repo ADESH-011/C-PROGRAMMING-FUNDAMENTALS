@@ -1226,3 +1226,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied empty/single-element checks review covering array-backed stack push/pop guards.
 
+### Command-line argv/strtol validation (undefined-behavior checklist)
+
+- **Date:** 2026-09-15
+- **Area:** `sys/cli`
+- **Focus:** Applied undefined-behavior checklist review covering command-line argv/strtol validation.
+
