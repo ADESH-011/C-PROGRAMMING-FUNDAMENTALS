@@ -1238,3 +1238,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied helper extraction notes review covering buffered fread/fwrite error handling.
 
+### In-place string reversal & trimming (header prototype contract)
+
+- **Date:** 2026-09-15
+- **Area:** `dsa/strings`
+- **Focus:** Applied header prototype contract review covering in-place string reversal & trimming.
+
