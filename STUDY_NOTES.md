@@ -1196,3 +1196,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied empty/single-element checks review covering binary search lower/upper bounds.
 
+### Array-backed stack push/pop guards (reference summary)
+
+- **Date:** 2026-09-15
+- **Area:** `dsa/stack`
+- **Focus:** Applied reference summary review covering array-backed stack push/pop guards.
+
