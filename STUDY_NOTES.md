@@ -1202,3 +1202,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied reference summary review covering array-backed stack push/pop guards.
 
+### Heap allocation & cleanup path audits (memory layout & locality)
+
+- **Date:** 2026-09-15
+- **Area:** `sys/malloc`
+- **Focus:** Applied memory layout & locality review covering heap allocation & cleanup path audits.
+
