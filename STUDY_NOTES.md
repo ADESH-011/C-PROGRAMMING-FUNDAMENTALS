@@ -1220,3 +1220,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied header prototype contract review covering leak & uninitialized-read checklists.
 
+### Array-backed stack push/pop guards (empty/single-element checks)
+
+- **Date:** 2026-09-15
+- **Area:** `dsa/stack`
+- **Focus:** Applied empty/single-element checks review covering array-backed stack push/pop guards.
+
