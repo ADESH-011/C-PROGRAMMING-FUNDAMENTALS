@@ -1166,3 +1166,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied undefined-behavior checklist review covering circular queue wraparound arithmetic.
 
+### 2D matrix transpose & boundary walk (overflow & NULL guards)
+
+- **Date:** 2026-09-15
+- **Area:** `dsa/matrix`
+- **Focus:** Applied overflow & NULL guards review covering 2d matrix transpose & boundary walk.
+
