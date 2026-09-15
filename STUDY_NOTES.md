@@ -1214,3 +1214,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied dry-run trace example review covering heap allocation & cleanup path audits.
 
+### Leak & uninitialized-read checklists (header prototype contract)
+
+- **Date:** 2026-09-15
+- **Area:** `qa/valgrind`
+- **Focus:** Applied header prototype contract review covering leak & uninitialized-read checklists.
+
