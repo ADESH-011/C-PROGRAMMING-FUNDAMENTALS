@@ -44,3 +44,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `integer-overflow`
 - **Note:** Unsigned overflow wraps modulo 2^N cleanly; signed integer overflow is undefined behavior and should be guarded before arithmetic.
 
+## PROJECT-04 review: bounds checking on array-backed storage
+
+- **Date:** 2026-09-20
+- **Topic:** `project-04-review`
+- **Note:** Documented walkthrough checklist for `PROJECT-04` focusing on bounds checking on array-backed storage and clean `-Wall -Wextra` builds.
+
