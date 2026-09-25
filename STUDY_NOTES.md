@@ -1250,3 +1250,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied GDB inspection commands review covering circular queue wraparound arithmetic.
 
+### Pointer const-correctness & arithmetic (undefined-behavior checklist)
+
+- **Date:** 2026-09-25
+- **Area:** `sys/pointers`
+- **Focus:** Applied undefined-behavior checklist review covering pointer const-correctness & arithmetic.
+
