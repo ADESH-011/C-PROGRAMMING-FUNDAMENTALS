@@ -1268,3 +1268,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied empty/single-element checks review covering clean -wall -wextra -wpedantic passes.
 
+### Buffered fread/fwrite error handling (reference summary)
+
+- **Date:** 2026-09-25
+- **Area:** `sys/file-io`
+- **Focus:** Applied reference summary review covering buffered fread/fwrite error handling.
+
