@@ -1262,3 +1262,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied empty/single-element checks review covering in-place string reversal & trimming.
 
+### Clean -Wall -Wextra -Wpedantic passes (empty/single-element checks)
+
+- **Date:** 2026-09-25
+- **Area:** `qa/warnings`
+- **Focus:** Applied empty/single-element checks review covering clean -wall -wextra -wpedantic passes.
+
