@@ -1274,3 +1274,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied reference summary review covering buffered fread/fwrite error handling.
 
+### Selection, insertion & merge sort traces (memory layout & locality)
+
+- **Date:** 2026-09-25
+- **Area:** `dsa/sorting`
+- **Focus:** Applied memory layout & locality review covering selection, insertion & merge sort traces.
+
