@@ -1244,3 +1244,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied header prototype contract review covering in-place string reversal & trimming.
 
+### Circular queue wraparound arithmetic (GDB inspection commands)
+
+- **Date:** 2026-09-25
+- **Area:** `dsa/queue`
+- **Focus:** Applied GDB inspection commands review covering circular queue wraparound arithmetic.
+
