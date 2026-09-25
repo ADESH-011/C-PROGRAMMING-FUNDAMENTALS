@@ -1256,3 +1256,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied undefined-behavior checklist review covering pointer const-correctness & arithmetic.
 
+### In-place string reversal & trimming (empty/single-element checks)
+
+- **Date:** 2026-09-25
+- **Area:** `dsa/strings`
+- **Focus:** Applied empty/single-element checks review covering in-place string reversal & trimming.
+
