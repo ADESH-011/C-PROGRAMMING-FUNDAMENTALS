@@ -1298,3 +1298,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied concept comparison table review covering buffered fread/fwrite error handling.
 
+### Heap allocation & cleanup path audits (boundary test cases)
+
+- **Date:** 2026-09-26
+- **Area:** `sys/malloc`
+- **Focus:** Applied boundary test cases review covering heap allocation & cleanup path audits.
+
