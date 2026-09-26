@@ -1328,3 +1328,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied time/space analysis review covering command-line argv/strtol validation.
 
+### Bitmask flag extraction & shifting (time/space analysis)
+
+- **Date:** 2026-09-26
+- **Area:** `sys/bitwise`
+- **Focus:** Applied time/space analysis review covering bitmask flag extraction & shifting.
+
