@@ -56,3 +56,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-01-intro-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-01-Intro` regarding hello-world I/O and exit codes and how to diagnose them with `-g` and sanitizers.
 
+## Initializing pointers safely
+
+- **Date:** 2026-09-26
+- **Topic:** `null-init`
+- **Note:** Initialize unassigned pointers to `NULL` and reset freed pointers to `NULL` to avoid dangling dereferences.
+
