@@ -62,3 +62,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `null-init`
 - **Note:** Initialize unassigned pointers to `NULL` and reset freed pointers to `NULL` to avoid dangling dereferences.
 
+## Const correctness in function APIs
+
+- **Date:** 2026-09-26
+- **Topic:** `const-params`
+- **Note:** Mark read-only pointer parameters `const T *` to document immutability and let the compiler catch accidental writes.
+
