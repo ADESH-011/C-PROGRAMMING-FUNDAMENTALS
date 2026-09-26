@@ -1280,3 +1280,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied memory layout & locality review covering selection, insertion & merge sort traces.
 
+### Struct padding & alignment checks (dry-run trace example)
+
+- **Date:** 2026-09-26
+- **Area:** `sys/structs`
+- **Focus:** Applied dry-run trace example review covering struct padding & alignment checks.
+
