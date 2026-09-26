@@ -50,3 +50,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-04-review`
 - **Note:** Documented walkthrough checklist for `PROJECT-04` focusing on bounds checking on array-backed storage and clean `-Wall -Wextra` builds.
 
+## CH-01-Intro common C pitfalls
+
+- **Date:** 2026-09-26
+- **Topic:** `ch-01-intro-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-01-Intro` regarding hello-world I/O and exit codes and how to diagnose them with `-g` and sanitizers.
+
