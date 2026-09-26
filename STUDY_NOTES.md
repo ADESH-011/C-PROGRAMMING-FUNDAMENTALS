@@ -68,3 +68,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `const-params`
 - **Note:** Mark read-only pointer parameters `const T *` to document immutability and let the compiler catch accidental writes.
 
+## Boundary testing with assert.h
+
+- **Date:** 2026-09-26
+- **Topic:** `assert-precond`
+- **Note:** Cover empty inputs, single-element arrays, duplicates, and `INT_MIN`/`INT_MAX` extremes in C test harnesses.
+
