@@ -1292,3 +1292,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied GDB inspection commands review covering in-place string reversal & trimming.
 
+### Buffered fread/fwrite error handling (concept comparison table)
+
+- **Date:** 2026-09-26
+- **Area:** `sys/file-io`
+- **Focus:** Applied concept comparison table review covering buffered fread/fwrite error handling.
+
