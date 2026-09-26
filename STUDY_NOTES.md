@@ -1286,3 +1286,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied dry-run trace example review covering struct padding & alignment checks.
 
+### In-place string reversal & trimming (GDB inspection commands)
+
+- **Date:** 2026-09-26
+- **Area:** `dsa/strings`
+- **Focus:** Applied GDB inspection commands review covering in-place string reversal & trimming.
+
