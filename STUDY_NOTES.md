@@ -1322,3 +1322,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied reference summary review covering singly linked list pointer updates.
 
+### Command-line argv/strtol validation (time/space analysis)
+
+- **Date:** 2026-09-26
+- **Area:** `sys/cli`
+- **Focus:** Applied time/space analysis review covering command-line argv/strtol validation.
+
