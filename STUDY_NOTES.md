@@ -1310,3 +1310,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied reference summary review covering bitmask flag extraction & shifting.
 
+### Command-line argv/strtol validation (dry-run trace example)
+
+- **Date:** 2026-09-26
+- **Area:** `sys/cli`
+- **Focus:** Applied dry-run trace example review covering command-line argv/strtol validation.
+
