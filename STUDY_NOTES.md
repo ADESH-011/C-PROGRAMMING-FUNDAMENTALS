@@ -80,3 +80,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-08-pitfalls`
 - **Note:** Captured common mistakes seen in `PROJECT-08` regarding memory cleanup on early-return error paths and how to diagnose them with `-g` and sanitizers.
 
+## PROJECT-07 edge-case checklist
+
+- **Date:** 2026-09-27
+- **Topic:** `project-07-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `PROJECT-07`: empty input, boundary lengths, and clean return codes.
+
