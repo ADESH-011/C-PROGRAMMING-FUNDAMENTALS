@@ -74,3 +74,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `assert-precond`
 - **Note:** Cover empty inputs, single-element arrays, duplicates, and `INT_MIN`/`INT_MAX` extremes in C test harnesses.
 
+## PROJECT-08 common C pitfalls
+
+- **Date:** 2026-09-27
+- **Topic:** `project-08-pitfalls`
+- **Note:** Captured common mistakes seen in `PROJECT-08` regarding memory cleanup on early-return error paths and how to diagnose them with `-g` and sanitizers.
+
