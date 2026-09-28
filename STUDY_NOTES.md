@@ -92,3 +92,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-03-review`
 - **Note:** Documented walkthrough checklist for `PROJECT-03` focusing on modularizing display formatting helpers and clean `-Wall -Wextra` builds.
 
+## PROJECT-10 time and space complexity
+
+- **Date:** 2026-09-28
+- **Topic:** `project-10-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-10` (refactoring duplicate parsing logic).
+
