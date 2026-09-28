@@ -86,3 +86,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-07-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `PROJECT-07`: empty input, boundary lengths, and clean return codes.
 
+## PROJECT-03 review: modularizing display formatting helpers
+
+- **Date:** 2026-09-28
+- **Topic:** `project-03-review`
+- **Note:** Documented walkthrough checklist for `PROJECT-03` focusing on modularizing display formatting helpers and clean `-Wall -Wextra` builds.
+
