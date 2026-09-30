@@ -98,3 +98,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-10-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-10` (refactoring duplicate parsing logic).
 
+## Zero-initialization with calloc
+
+- **Date:** 2026-09-30
+- **Topic:** `calloc-zero`
+- **Note:** Use `calloc(count, elem_sz)` when zeroed memory is needed—it also guards multiplication overflow automatically.
+
