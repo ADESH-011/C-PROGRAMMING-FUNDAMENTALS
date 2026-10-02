@@ -1388,3 +1388,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied boundary test cases review covering in-place string reversal & trimming.
 
+### Pointer const-correctness & arithmetic (GDB inspection commands)
+
+- **Date:** 2026-10-02
+- **Area:** `sys/pointers`
+- **Focus:** Applied GDB inspection commands review covering pointer const-correctness & arithmetic.
+
