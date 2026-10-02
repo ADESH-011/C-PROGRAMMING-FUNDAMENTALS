@@ -1340,3 +1340,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied concept comparison table review covering array-backed stack push/pop guards.
 
+### Array-backed stack push/pop guards (overflow & NULL guards)
+
+- **Date:** 2026-10-02
+- **Area:** `dsa/stack`
+- **Focus:** Applied overflow & NULL guards review covering array-backed stack push/pop guards.
+
