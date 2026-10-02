@@ -1400,3 +1400,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied dry-run trace example review covering circular queue wraparound arithmetic.
 
+### Pointer const-correctness & arithmetic (helper extraction notes)
+
+- **Date:** 2026-10-02
+- **Area:** `sys/pointers`
+- **Focus:** Applied helper extraction notes review covering pointer const-correctness & arithmetic.
+
