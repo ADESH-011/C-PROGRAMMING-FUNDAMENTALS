@@ -1370,3 +1370,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied readability notes review covering command-line argv/strtol validation.
 
+### Leak & uninitialized-read checklists (memory layout & locality)
+
+- **Date:** 2026-10-02
+- **Area:** `qa/valgrind`
+- **Focus:** Applied memory layout & locality review covering leak & uninitialized-read checklists.
+
