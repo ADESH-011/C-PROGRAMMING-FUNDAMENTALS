@@ -104,3 +104,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `calloc-zero`
 - **Note:** Use `calloc(count, elem_sz)` when zeroed memory is needed—it also guards multiplication overflow automatically.
 
+## Header include guards
+
+- **Date:** 2026-10-02
+- **Topic:** `header-guards`
+- **Note:** Protect `.h` declarations with `#ifndef`/`#define`/`#endif` to prevent duplicate symbol errors across translation units.
+
