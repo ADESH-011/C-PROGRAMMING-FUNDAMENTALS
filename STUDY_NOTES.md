@@ -116,3 +116,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-04-conditionals-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-04-Conditionals`: empty input, boundary lengths, and clean return codes.
 
+## PROJECT-06 review: menu loop exit safety and buffer clearing
+
+- **Date:** 2026-10-02
+- **Topic:** `project-06-review`
+- **Note:** Documented walkthrough checklist for `PROJECT-06` focusing on menu loop exit safety and buffer clearing and clean `-Wall -Wextra` builds.
+
