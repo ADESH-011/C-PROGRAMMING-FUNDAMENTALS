@@ -1334,3 +1334,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied time/space analysis review covering bitmask flag extraction & shifting.
 
+### Array-backed stack push/pop guards (concept comparison table)
+
+- **Date:** 2026-10-02
+- **Area:** `dsa/stack`
+- **Focus:** Applied concept comparison table review covering array-backed stack push/pop guards.
+
