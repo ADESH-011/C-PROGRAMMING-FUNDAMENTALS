@@ -110,3 +110,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `header-guards`
 - **Note:** Protect `.h` declarations with `#ifndef`/`#define`/`#endif` to prevent duplicate symbol errors across translation units.
 
+## CH-04-Conditionals edge-case checklist
+
+- **Date:** 2026-10-02
+- **Topic:** `ch-04-conditionals-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-04-Conditionals`: empty input, boundary lengths, and clean return codes.
+
