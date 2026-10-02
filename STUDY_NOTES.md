@@ -1382,3 +1382,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied concept comparison table review covering singly linked list pointer updates.
 
+### In-place string reversal & trimming (boundary test cases)
+
+- **Date:** 2026-10-02
+- **Area:** `dsa/strings`
+- **Focus:** Applied boundary test cases review covering in-place string reversal & trimming.
+
