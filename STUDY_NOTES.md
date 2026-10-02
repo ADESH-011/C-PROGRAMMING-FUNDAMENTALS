@@ -1376,3 +1376,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied memory layout & locality review covering leak & uninitialized-read checklists.
 
+### Singly linked list pointer updates (concept comparison table)
+
+- **Date:** 2026-10-02
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied concept comparison table review covering singly linked list pointer updates.
+
