@@ -1358,3 +1358,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied concept comparison table review covering 2d matrix transpose & boundary walk.
 
+### Binary search lower/upper bounds (time/space analysis)
+
+- **Date:** 2026-10-02
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied time/space analysis review covering binary search lower/upper bounds.
+
