@@ -1352,3 +1352,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied memory layout & locality review covering singly linked list pointer updates.
 
+### 2D matrix transpose & boundary walk (concept comparison table)
+
+- **Date:** 2026-10-02
+- **Area:** `dsa/matrix`
+- **Focus:** Applied concept comparison table review covering 2d matrix transpose & boundary walk.
+
