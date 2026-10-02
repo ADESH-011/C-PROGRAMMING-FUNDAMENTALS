@@ -1364,3 +1364,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied time/space analysis review covering binary search lower/upper bounds.
 
+### Command-line argv/strtol validation (readability notes)
+
+- **Date:** 2026-10-02
+- **Area:** `sys/cli`
+- **Focus:** Applied readability notes review covering command-line argv/strtol validation.
+
