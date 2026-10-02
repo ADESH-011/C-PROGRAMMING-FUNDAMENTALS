@@ -1394,3 +1394,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied GDB inspection commands review covering pointer const-correctness & arithmetic.
 
+### Circular queue wraparound arithmetic (dry-run trace example)
+
+- **Date:** 2026-10-02
+- **Area:** `dsa/queue`
+- **Focus:** Applied dry-run trace example review covering circular queue wraparound arithmetic.
+
