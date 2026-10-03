@@ -1436,3 +1436,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied memory layout & locality review covering clean -wall -wextra -wpedantic passes.
 
+### Selection, insertion & merge sort traces (readability notes)
+
+- **Date:** 2026-10-03
+- **Area:** `dsa/sorting`
+- **Focus:** Applied readability notes review covering selection, insertion & merge sort traces.
+
