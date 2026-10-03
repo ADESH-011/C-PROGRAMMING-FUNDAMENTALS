@@ -1442,3 +1442,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied readability notes review covering selection, insertion & merge sort traces.
 
+### Singly linked list pointer updates (empty/single-element checks)
+
+- **Date:** 2026-10-03
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied empty/single-element checks review covering singly linked list pointer updates.
+
