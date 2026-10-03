@@ -1430,3 +1430,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied empty/single-element checks review covering command-line argv/strtol validation.
 
+### Clean -Wall -Wextra -Wpedantic passes (memory layout & locality)
+
+- **Date:** 2026-10-03
+- **Area:** `qa/warnings`
+- **Focus:** Applied memory layout & locality review covering clean -wall -wextra -wpedantic passes.
+
