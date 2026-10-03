@@ -1406,3 +1406,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied helper extraction notes review covering pointer const-correctness & arithmetic.
 
+### Clean -Wall -Wextra -Wpedantic passes (readability notes)
+
+- **Date:** 2026-10-03
+- **Area:** `qa/warnings`
+- **Focus:** Applied readability notes review covering clean -wall -wextra -wpedantic passes.
+
