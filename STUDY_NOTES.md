@@ -1424,3 +1424,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied reference summary review covering clean -wall -wextra -wpedantic passes.
 
+### Command-line argv/strtol validation (empty/single-element checks)
+
+- **Date:** 2026-10-03
+- **Area:** `sys/cli`
+- **Focus:** Applied empty/single-element checks review covering command-line argv/strtol validation.
+
