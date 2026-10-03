@@ -1412,3 +1412,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied readability notes review covering clean -wall -wextra -wpedantic passes.
 
+### In-place string reversal & trimming (memory layout & locality)
+
+- **Date:** 2026-10-03
+- **Area:** `dsa/strings`
+- **Focus:** Applied memory layout & locality review covering in-place string reversal & trimming.
+
