@@ -1484,3 +1484,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied concept comparison table review covering bitmask flag extraction & shifting.
 
+### Pointer const-correctness & arithmetic (header prototype contract)
+
+- **Date:** 2026-10-04
+- **Area:** `sys/pointers`
+- **Focus:** Applied header prototype contract review covering pointer const-correctness & arithmetic.
+
