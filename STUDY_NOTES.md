@@ -1448,3 +1448,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied empty/single-element checks review covering singly linked list pointer updates.
 
+### Bitmask flag extraction & shifting (boundary test cases)
+
+- **Date:** 2026-10-04
+- **Area:** `sys/bitwise`
+- **Focus:** Applied boundary test cases review covering bitmask flag extraction & shifting.
+
