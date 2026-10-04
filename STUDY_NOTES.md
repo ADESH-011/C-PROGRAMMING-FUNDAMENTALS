@@ -1508,3 +1508,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied helper extraction notes review covering struct padding & alignment checks.
 
+### Singly linked list pointer updates (helper extraction notes)
+
+- **Date:** 2026-10-04
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied helper extraction notes review covering singly linked list pointer updates.
+
