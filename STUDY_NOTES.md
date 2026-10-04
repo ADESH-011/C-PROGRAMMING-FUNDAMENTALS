@@ -1478,3 +1478,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied GDB inspection commands review covering 2d matrix transpose & boundary walk.
 
+### Bitmask flag extraction & shifting (concept comparison table)
+
+- **Date:** 2026-10-04
+- **Area:** `sys/bitwise`
+- **Focus:** Applied concept comparison table review covering bitmask flag extraction & shifting.
+
