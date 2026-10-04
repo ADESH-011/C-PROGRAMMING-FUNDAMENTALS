@@ -1460,3 +1460,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied empty/single-element checks review covering buffered fread/fwrite error handling.
 
+### Buffered fread/fwrite error handling (time/space analysis)
+
+- **Date:** 2026-10-04
+- **Area:** `sys/file-io`
+- **Focus:** Applied time/space analysis review covering buffered fread/fwrite error handling.
+
