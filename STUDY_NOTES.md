@@ -1466,3 +1466,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied time/space analysis review covering buffered fread/fwrite error handling.
 
+### Array-backed stack push/pop guards (dry-run trace example)
+
+- **Date:** 2026-10-04
+- **Area:** `dsa/stack`
+- **Focus:** Applied dry-run trace example review covering array-backed stack push/pop guards.
+
