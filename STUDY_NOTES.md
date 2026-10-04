@@ -1472,3 +1472,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied dry-run trace example review covering array-backed stack push/pop guards.
 
+### 2D matrix transpose & boundary walk (GDB inspection commands)
+
+- **Date:** 2026-10-04
+- **Area:** `dsa/matrix`
+- **Focus:** Applied GDB inspection commands review covering 2d matrix transpose & boundary walk.
+
