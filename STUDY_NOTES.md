@@ -1502,3 +1502,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied helper extraction notes review covering array rotation & reversal.
 
+### Struct padding & alignment checks (helper extraction notes)
+
+- **Date:** 2026-10-04
+- **Area:** `sys/structs`
+- **Focus:** Applied helper extraction notes review covering struct padding & alignment checks.
+
