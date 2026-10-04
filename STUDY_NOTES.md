@@ -122,3 +122,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-06-review`
 - **Note:** Documented walkthrough checklist for `PROJECT-06` focusing on menu loop exit safety and buffer clearing and clean `-Wall -Wextra` builds.
 
+## Choosing safe sentinel values
+
+- **Date:** 2026-10-04
+- **Topic:** `sentinel-values`
+- **Note:** Prefer returning status codes plus output pointers when every numeric value in the type range is valid data.
+
