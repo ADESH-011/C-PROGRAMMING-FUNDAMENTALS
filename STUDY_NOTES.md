@@ -1496,3 +1496,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied empty/single-element checks review covering circular queue wraparound arithmetic.
 
+### Array rotation & reversal (helper extraction notes)
+
+- **Date:** 2026-10-04
+- **Area:** `dsa/arrays`
+- **Focus:** Applied helper extraction notes review covering array rotation & reversal.
+
