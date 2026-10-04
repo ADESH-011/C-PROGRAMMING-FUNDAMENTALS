@@ -128,3 +128,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `sentinel-values`
 - **Note:** Prefer returning status codes plus output pointers when every numeric value in the type range is valid data.
 
+## CH-12-Dynamic-Memory common C pitfalls
+
+- **Date:** 2026-10-04
+- **Topic:** `ch-12-dynamic-memory-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-12-Dynamic-Memory` regarding dynamic vector growth and cleanup paths and how to diagnose them with `-g` and sanitizers.
+
