@@ -140,3 +140,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `hash-table`
 - **Note:** Resize hash tables once load exceeds ~0.70 and handle tombstones cleanly on deletion.
 
+## CH-10-Structures edge-case checklist
+
+- **Date:** 2026-10-05
+- **Topic:** `ch-10-structures-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-10-Structures`: empty input, boundary lengths, and clean return codes.
+
