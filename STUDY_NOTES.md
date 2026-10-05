@@ -146,3 +146,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-10-structures-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-10-Structures`: empty input, boundary lengths, and clean return codes.
 
+## PROJECT-01 review: CLI input validation and state transitions
+
+- **Date:** 2026-10-05
+- **Topic:** `project-01-review`
+- **Note:** Documented walkthrough checklist for `PROJECT-01` focusing on CLI input validation and state transitions and clean `-Wall -Wextra` builds.
+
