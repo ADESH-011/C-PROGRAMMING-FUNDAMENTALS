@@ -134,3 +134,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-12-dynamic-memory-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-12-Dynamic-Memory` regarding dynamic vector growth and cleanup paths and how to diagnose them with `-g` and sanitizers.
 
+## Open-addressing load factors
+
+- **Date:** 2026-10-05
+- **Topic:** `hash-table`
+- **Note:** Resize hash tables once load exceeds ~0.70 and handle tombstones cleanly on deletion.
+
