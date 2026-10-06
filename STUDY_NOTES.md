@@ -1574,3 +1574,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied memory layout & locality review covering array rotation & reversal.
 
+### Heap allocation & cleanup path audits (empty/single-element checks)
+
+- **Date:** 2026-10-06
+- **Area:** `sys/malloc`
+- **Focus:** Applied empty/single-element checks review covering heap allocation & cleanup path audits.
+
