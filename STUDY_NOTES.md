@@ -1586,3 +1586,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied reference summary review covering array rotation & reversal.
 
+### Circular queue wraparound arithmetic (boundary test cases)
+
+- **Date:** 2026-10-06
+- **Area:** `dsa/queue`
+- **Focus:** Applied boundary test cases review covering circular queue wraparound arithmetic.
+
