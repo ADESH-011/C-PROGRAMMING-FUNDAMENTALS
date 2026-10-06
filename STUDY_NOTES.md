@@ -1538,3 +1538,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied overflow & NULL guards review covering bitmask flag extraction & shifting.
 
+### Singly linked list pointer updates (time/space analysis)
+
+- **Date:** 2026-10-06
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied time/space analysis review covering singly linked list pointer updates.
+
