@@ -1544,3 +1544,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied time/space analysis review covering singly linked list pointer updates.
 
+### Struct padding & alignment checks (reference summary)
+
+- **Date:** 2026-10-06
+- **Area:** `sys/structs`
+- **Focus:** Applied reference summary review covering struct padding & alignment checks.
+
