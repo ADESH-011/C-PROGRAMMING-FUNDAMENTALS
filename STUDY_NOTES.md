@@ -1598,3 +1598,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied overflow & NULL guards review covering singly linked list pointer updates.
 
+### Command-line argv/strtol validation (GDB inspection commands)
+
+- **Date:** 2026-10-06
+- **Area:** `sys/cli`
+- **Focus:** Applied GDB inspection commands review covering command-line argv/strtol validation.
+
