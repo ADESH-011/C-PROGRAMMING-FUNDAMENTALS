@@ -1562,3 +1562,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied dry-run trace example review covering singly linked list pointer updates.
 
+### Array rotation & reversal (overflow & NULL guards)
+
+- **Date:** 2026-10-06
+- **Area:** `dsa/arrays`
+- **Focus:** Applied overflow & NULL guards review covering array rotation & reversal.
+
