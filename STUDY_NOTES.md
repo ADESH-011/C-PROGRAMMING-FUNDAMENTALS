@@ -1514,3 +1514,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied helper extraction notes review covering singly linked list pointer updates.
 
+### Selection, insertion & merge sort traces (GDB inspection commands)
+
+- **Date:** 2026-10-06
+- **Area:** `dsa/sorting`
+- **Focus:** Applied GDB inspection commands review covering selection, insertion & merge sort traces.
+
