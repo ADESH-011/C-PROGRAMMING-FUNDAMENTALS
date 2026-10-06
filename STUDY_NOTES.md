@@ -1550,3 +1550,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied reference summary review covering struct padding & alignment checks.
 
+### Array rotation & reversal (boundary test cases)
+
+- **Date:** 2026-10-06
+- **Area:** `dsa/arrays`
+- **Focus:** Applied boundary test cases review covering array rotation & reversal.
+
