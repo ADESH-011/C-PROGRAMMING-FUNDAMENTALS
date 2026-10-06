@@ -1520,3 +1520,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied GDB inspection commands review covering selection, insertion & merge sort traces.
 
+### Buffered fread/fwrite error handling (undefined-behavior checklist)
+
+- **Date:** 2026-10-06
+- **Area:** `sys/file-io`
+- **Focus:** Applied undefined-behavior checklist review covering buffered fread/fwrite error handling.
+
