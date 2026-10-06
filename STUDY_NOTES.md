@@ -1568,3 +1568,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied overflow & NULL guards review covering array rotation & reversal.
 
+### Array rotation & reversal (memory layout & locality)
+
+- **Date:** 2026-10-06
+- **Area:** `dsa/arrays`
+- **Focus:** Applied memory layout & locality review covering array rotation & reversal.
+
