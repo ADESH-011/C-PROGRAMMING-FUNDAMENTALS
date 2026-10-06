@@ -1592,3 +1592,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied boundary test cases review covering circular queue wraparound arithmetic.
 
+### Singly linked list pointer updates (overflow & NULL guards)
+
+- **Date:** 2026-10-06
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied overflow & NULL guards review covering singly linked list pointer updates.
+
