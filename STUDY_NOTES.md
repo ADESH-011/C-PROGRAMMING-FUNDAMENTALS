@@ -1526,3 +1526,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied undefined-behavior checklist review covering buffered fread/fwrite error handling.
 
+### Leak & uninitialized-read checklists (readability notes)
+
+- **Date:** 2026-10-06
+- **Area:** `qa/valgrind`
+- **Focus:** Applied readability notes review covering leak & uninitialized-read checklists.
+
