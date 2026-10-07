@@ -1604,3 +1604,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied GDB inspection commands review covering command-line argv/strtol validation.
 
+### Array rotation & reversal (GDB inspection commands)
+
+- **Date:** 2026-10-07
+- **Area:** `dsa/arrays`
+- **Focus:** Applied GDB inspection commands review covering array rotation & reversal.
+
