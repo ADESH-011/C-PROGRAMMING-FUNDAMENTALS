@@ -1616,3 +1616,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied dry-run trace example review covering bitmask flag extraction & shifting.
 
+### Selection, insertion & merge sort traces (header prototype contract)
+
+- **Date:** 2026-10-07
+- **Area:** `dsa/sorting`
+- **Focus:** Applied header prototype contract review covering selection, insertion & merge sort traces.
+
