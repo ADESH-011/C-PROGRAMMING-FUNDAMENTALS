@@ -1610,3 +1610,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied GDB inspection commands review covering array rotation & reversal.
 
+### Bitmask flag extraction & shifting (dry-run trace example)
+
+- **Date:** 2026-10-07
+- **Area:** `sys/bitwise`
+- **Focus:** Applied dry-run trace example review covering bitmask flag extraction & shifting.
+
