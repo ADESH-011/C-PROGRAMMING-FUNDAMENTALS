@@ -1628,3 +1628,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied time/space analysis review covering array rotation & reversal.
 
+### Array rotation & reversal (concept comparison table)
+
+- **Date:** 2026-10-07
+- **Area:** `dsa/arrays`
+- **Focus:** Applied concept comparison table review covering array rotation & reversal.
+
