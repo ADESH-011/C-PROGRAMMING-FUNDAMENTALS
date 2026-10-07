@@ -152,3 +152,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-01-review`
 - **Note:** Documented walkthrough checklist for `PROJECT-01` focusing on CLI input validation and state transitions and clean `-Wall -Wextra` builds.
 
+## Checking fopen and fclose errors
+
+- **Date:** 2026-10-07
+- **Topic:** `fopen-check`
+- **Note:** Always validate `fopen` returns non-NULL and inspect `fclose` on writable streams to catch delayed flush errors.
+
