@@ -1634,3 +1634,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied concept comparison table review covering array rotation & reversal.
 
+### Heap allocation & cleanup path audits (concept comparison table)
+
+- **Date:** 2026-10-07
+- **Area:** `sys/malloc`
+- **Focus:** Applied concept comparison table review covering heap allocation & cleanup path audits.
+
