@@ -1622,3 +1622,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied header prototype contract review covering selection, insertion & merge sort traces.
 
+### Array rotation & reversal (time/space analysis)
+
+- **Date:** 2026-10-07
+- **Area:** `dsa/arrays`
+- **Focus:** Applied time/space analysis review covering array rotation & reversal.
+
