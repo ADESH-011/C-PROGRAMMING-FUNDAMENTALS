@@ -164,3 +164,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `unsigned-reverse`
 - **Note:** Use `for (size_t i = n; i-- > 0; )` to iterate backwards without underflow wraparound.
 
+## Matching printf format specifiers
+
+- **Date:** 2026-10-08
+- **Topic:** `format-spec`
+- **Note:** Pair `size_t` with `%zu`, `ptrdiff_t` with `%td`, and `uint64_t` with `PRIu64` from `<inttypes.h>`.
+
