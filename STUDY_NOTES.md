@@ -158,3 +158,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `fopen-check`
 - **Note:** Always validate `fopen` returns non-NULL and inspect `fclose` on writable streams to catch delayed flush errors.
 
+## Reverse loops with size_t indices
+
+- **Date:** 2026-10-08
+- **Topic:** `unsigned-reverse`
+- **Note:** Use `for (size_t i = n; i-- > 0; )` to iterate backwards without underflow wraparound.
+
