@@ -170,3 +170,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `format-spec`
 - **Note:** Pair `size_t` with `%zu`, `ptrdiff_t` with `%td`, and `uint64_t` with `PRIu64` from `<inttypes.h>`.
 
+## CH-08-Arrays review: linear search, binary search, and matrix ops
+
+- **Date:** 2026-10-09
+- **Topic:** `ch-08-arrays-review`
+- **Note:** Documented walkthrough checklist for `CH-08-Arrays` focusing on linear search, binary search, and matrix ops and clean `-Wall -Wextra` builds.
+
