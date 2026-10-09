@@ -176,3 +176,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-08-arrays-review`
 - **Note:** Documented walkthrough checklist for `CH-08-Arrays` focusing on linear search, binary search, and matrix ops and clean `-Wall -Wextra` builds.
 
+## CH-07-Pointers review: pointer swapping and address tracing
+
+- **Date:** 2026-10-09
+- **Topic:** `ch-07-pointers-review`
+- **Note:** Documented walkthrough checklist for `CH-07-Pointers` focusing on pointer swapping and address tracing and clean `-Wall -Wextra` builds.
+
