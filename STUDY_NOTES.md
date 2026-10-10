@@ -1688,3 +1688,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied undefined-behavior checklist review covering array rotation & reversal.
 
+### Buffered fread/fwrite error handling (GDB inspection commands)
+
+- **Date:** 2026-10-10
+- **Area:** `sys/file-io`
+- **Focus:** Applied GDB inspection commands review covering buffered fread/fwrite error handling.
+
