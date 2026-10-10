@@ -1676,3 +1676,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied empty/single-element checks review covering selection, insertion & merge sort traces.
 
+### Command-line argv/strtol validation (memory layout & locality)
+
+- **Date:** 2026-10-10
+- **Area:** `sys/cli`
+- **Focus:** Applied memory layout & locality review covering command-line argv/strtol validation.
+
