@@ -1658,3 +1658,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied dry-run trace example review covering in-place string reversal & trimming.
 
+### Circular queue wraparound arithmetic (header prototype contract)
+
+- **Date:** 2026-10-10
+- **Area:** `dsa/queue`
+- **Focus:** Applied header prototype contract review covering circular queue wraparound arithmetic.
+
