@@ -1682,3 +1682,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied memory layout & locality review covering command-line argv/strtol validation.
 
+### Array rotation & reversal (undefined-behavior checklist)
+
+- **Date:** 2026-10-10
+- **Area:** `dsa/arrays`
+- **Focus:** Applied undefined-behavior checklist review covering array rotation & reversal.
+
