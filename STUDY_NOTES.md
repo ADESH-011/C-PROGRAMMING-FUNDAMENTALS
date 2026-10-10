@@ -1646,3 +1646,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied time/space analysis review covering 2d matrix transpose & boundary walk.
 
+### Struct padding & alignment checks (memory layout & locality)
+
+- **Date:** 2026-10-10
+- **Area:** `sys/structs`
+- **Focus:** Applied memory layout & locality review covering struct padding & alignment checks.
+
