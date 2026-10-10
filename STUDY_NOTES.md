@@ -1652,3 +1652,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied memory layout & locality review covering struct padding & alignment checks.
 
+### In-place string reversal & trimming (dry-run trace example)
+
+- **Date:** 2026-10-10
+- **Area:** `dsa/strings`
+- **Focus:** Applied dry-run trace example review covering in-place string reversal & trimming.
+
