@@ -1670,3 +1670,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied boundary test cases review covering pointer const-correctness & arithmetic.
 
+### Selection, insertion & merge sort traces (empty/single-element checks)
+
+- **Date:** 2026-10-10
+- **Area:** `dsa/sorting`
+- **Focus:** Applied empty/single-element checks review covering selection, insertion & merge sort traces.
+
