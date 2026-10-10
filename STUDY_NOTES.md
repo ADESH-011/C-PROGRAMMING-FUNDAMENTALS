@@ -1640,3 +1640,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied concept comparison table review covering heap allocation & cleanup path audits.
 
+### 2D matrix transpose & boundary walk (time/space analysis)
+
+- **Date:** 2026-10-10
+- **Area:** `dsa/matrix`
+- **Focus:** Applied time/space analysis review covering 2d matrix transpose & boundary walk.
+
