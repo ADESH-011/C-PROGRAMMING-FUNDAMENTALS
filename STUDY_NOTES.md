@@ -1664,3 +1664,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied header prototype contract review covering circular queue wraparound arithmetic.
 
+### Pointer const-correctness & arithmetic (boundary test cases)
+
+- **Date:** 2026-10-10
+- **Area:** `sys/pointers`
+- **Focus:** Applied boundary test cases review covering pointer const-correctness & arithmetic.
+
