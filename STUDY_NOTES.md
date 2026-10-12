@@ -182,3 +182,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-07-pointers-review`
 - **Note:** Documented walkthrough checklist for `CH-07-Pointers` focusing on pointer swapping and address tracing and clean `-Wall -Wextra` builds.
 
+## CH-10-Structures time and space complexity
+
+- **Date:** 2026-10-12
+- **Topic:** `ch-10-structures-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-10-Structures` (nested records and array-of-structs sorting).
+
