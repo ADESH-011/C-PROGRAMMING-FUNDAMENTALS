@@ -1700,3 +1700,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied time/space analysis review covering leak & uninitialized-read checklists.
 
+### Buffered fread/fwrite error handling (memory layout & locality)
+
+- **Date:** 2026-10-14
+- **Area:** `sys/file-io`
+- **Focus:** Applied memory layout & locality review covering buffered fread/fwrite error handling.
+
