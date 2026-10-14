@@ -1718,3 +1718,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied dry-run trace example review covering array rotation & reversal.
 
+### Binary search lower/upper bounds (GDB inspection commands)
+
+- **Date:** 2026-10-14
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied GDB inspection commands review covering binary search lower/upper bounds.
+
