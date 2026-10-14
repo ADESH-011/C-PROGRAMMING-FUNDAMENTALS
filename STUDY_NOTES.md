@@ -1712,3 +1712,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied concept comparison table review covering in-place string reversal & trimming.
 
+### Array rotation & reversal (dry-run trace example)
+
+- **Date:** 2026-10-14
+- **Area:** `dsa/arrays`
+- **Focus:** Applied dry-run trace example review covering array rotation & reversal.
+
