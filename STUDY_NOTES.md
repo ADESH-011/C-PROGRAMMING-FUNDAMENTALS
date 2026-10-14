@@ -1694,3 +1694,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied GDB inspection commands review covering buffered fread/fwrite error handling.
 
+### Leak & uninitialized-read checklists (time/space analysis)
+
+- **Date:** 2026-10-14
+- **Area:** `qa/valgrind`
+- **Focus:** Applied time/space analysis review covering leak & uninitialized-read checklists.
+
