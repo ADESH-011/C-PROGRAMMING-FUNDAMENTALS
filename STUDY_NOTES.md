@@ -1706,3 +1706,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied memory layout & locality review covering buffered fread/fwrite error handling.
 
+### In-place string reversal & trimming (concept comparison table)
+
+- **Date:** 2026-10-14
+- **Area:** `dsa/strings`
+- **Focus:** Applied concept comparison table review covering in-place string reversal & trimming.
+
