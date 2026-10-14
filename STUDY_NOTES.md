@@ -1724,3 +1724,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied GDB inspection commands review covering binary search lower/upper bounds.
 
+### Buffered fread/fwrite error handling (dry-run trace example)
+
+- **Date:** 2026-10-14
+- **Area:** `sys/file-io`
+- **Focus:** Applied dry-run trace example review covering buffered fread/fwrite error handling.
+
