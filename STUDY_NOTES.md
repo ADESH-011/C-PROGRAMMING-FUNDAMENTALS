@@ -194,3 +194,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `c-standards`
 - **Note:** Specify `-std=c11` explicitly so loop-scoped declarations, `<stdbool.h>`, and fixed-width types behave consistently.
 
+## CH-08-Arrays time and space complexity
+
+- **Date:** 2026-10-15
+- **Topic:** `ch-08-arrays-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-08-Arrays` (linear search, binary search, and matrix ops).
+
