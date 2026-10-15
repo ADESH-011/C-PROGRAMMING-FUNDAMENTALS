@@ -200,3 +200,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-08-arrays-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-08-Arrays` (linear search, binary search, and matrix ops).
 
+## Non-overlapping buffers and restrict
+
+- **Date:** 2026-10-15
+- **Topic:** `restrict-alias`
+- **Note:** Use `memcpy` for non-overlapping copies and `memmove` whenever source and destination ranges may overlap.
+
