@@ -188,3 +188,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-10-structures-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-10-Structures` (nested records and array-of-structs sorting).
 
+## Comparing C99, C11, and C17
+
+- **Date:** 2026-10-15
+- **Topic:** `c-standards`
+- **Note:** Specify `-std=c11` explicitly so loop-scoped declarations, `<stdbool.h>`, and fixed-width types behave consistently.
+
