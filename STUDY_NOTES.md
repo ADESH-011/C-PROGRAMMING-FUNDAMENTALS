@@ -206,3 +206,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `restrict-alias`
 - **Note:** Use `memcpy` for non-overlapping copies and `memmove` whenever source and destination ranges may overlap.
 
+## PROJECT-10 edge-case checklist
+
+- **Date:** 2026-10-16
+- **Topic:** `project-10-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `PROJECT-10`: empty input, boundary lengths, and clean return codes.
+
