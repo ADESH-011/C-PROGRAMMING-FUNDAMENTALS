@@ -1748,3 +1748,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied helper extraction notes review covering heap allocation & cleanup path audits.
 
+### Bitmask flag extraction & shifting (readability notes)
+
+- **Date:** 2026-10-20
+- **Area:** `sys/bitwise`
+- **Focus:** Applied readability notes review covering bitmask flag extraction & shifting.
+
