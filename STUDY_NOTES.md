@@ -1730,3 +1730,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied dry-run trace example review covering buffered fread/fwrite error handling.
 
+### 2D matrix transpose & boundary walk (empty/single-element checks)
+
+- **Date:** 2026-10-20
+- **Area:** `dsa/matrix`
+- **Focus:** Applied empty/single-element checks review covering 2d matrix transpose & boundary walk.
+
