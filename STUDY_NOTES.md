@@ -1742,3 +1742,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied dry-run trace example review covering leak & uninitialized-read checklists.
 
+### Heap allocation & cleanup path audits (helper extraction notes)
+
+- **Date:** 2026-10-20
+- **Area:** `sys/malloc`
+- **Focus:** Applied helper extraction notes review covering heap allocation & cleanup path audits.
+
