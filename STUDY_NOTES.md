@@ -1736,3 +1736,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied empty/single-element checks review covering 2d matrix transpose & boundary walk.
 
+### Leak & uninitialized-read checklists (dry-run trace example)
+
+- **Date:** 2026-10-20
+- **Area:** `qa/valgrind`
+- **Focus:** Applied dry-run trace example review covering leak & uninitialized-read checklists.
+
