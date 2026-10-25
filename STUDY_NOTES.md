@@ -218,3 +218,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-07-pointers-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-07-Pointers` regarding pointer swapping and address tracing and how to diagnose them with `-g` and sanitizers.
 
+## Designated initializers in C99
+
+- **Date:** 2026-10-25
+- **Topic:** `designated-init`
+- **Note:** Initialize structs with `.field = value` so omitted members default to zero and field order changes stay readable.
+
