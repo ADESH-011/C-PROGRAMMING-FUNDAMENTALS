@@ -224,3 +224,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `designated-init`
 - **Note:** Initialize structs with `.field = value` so omitted members default to zero and field order changes stay readable.
 
+## Explicit switch break and fallthrough
+
+- **Date:** 2026-10-25
+- **Topic:** `switch-fallthrough`
+- **Note:** Document intentional switch fallthroughs and include a `default` branch to catch unexpected enum values.
+
