@@ -212,3 +212,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-10-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `PROJECT-10`: empty input, boundary lengths, and clean return codes.
 
+## CH-07-Pointers common C pitfalls
+
+- **Date:** 2026-10-25
+- **Topic:** `ch-07-pointers-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-07-Pointers` regarding pointer swapping and address tracing and how to diagnose them with `-g` and sanitizers.
+
