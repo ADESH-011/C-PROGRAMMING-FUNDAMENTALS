@@ -230,3 +230,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `switch-fallthrough`
 - **Note:** Document intentional switch fallthroughs and include a `default` branch to catch unexpected enum values.
 
+## Keeping ternary expressions readable
+
+- **Date:** 2026-10-25
+- **Topic:** `ternary-readability`
+- **Note:** Reserve `?:` for simple value selection and prefer `if`/`else` for multi-branch state mutations.
+
