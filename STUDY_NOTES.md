@@ -242,3 +242,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-01-intro-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-01-Intro` (hello-world I/O and exit codes).
 
+## CH-04-Conditionals common C pitfalls
+
+- **Date:** 2026-10-26
+- **Topic:** `ch-04-conditionals-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-04-Conditionals` regarding branch coverage and edge cases and how to diagnose them with `-g` and sanitizers.
+
