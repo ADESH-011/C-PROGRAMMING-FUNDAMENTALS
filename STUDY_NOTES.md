@@ -1778,3 +1778,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied concept comparison table review covering struct padding & alignment checks.
 
+### Array-backed stack push/pop guards (helper extraction notes)
+
+- **Date:** 2026-10-26
+- **Area:** `dsa/stack`
+- **Focus:** Applied helper extraction notes review covering array-backed stack push/pop guards.
+
