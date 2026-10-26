@@ -1760,3 +1760,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied header prototype contract review covering singly linked list pointer updates.
 
+### 2D matrix transpose & boundary walk (reference summary)
+
+- **Date:** 2026-10-26
+- **Area:** `dsa/matrix`
+- **Focus:** Applied reference summary review covering 2d matrix transpose & boundary walk.
+
