@@ -1766,3 +1766,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied reference summary review covering 2d matrix transpose & boundary walk.
 
+### Singly linked list pointer updates (undefined-behavior checklist)
+
+- **Date:** 2026-10-26
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied undefined-behavior checklist review covering singly linked list pointer updates.
+
