@@ -1790,3 +1790,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied readability notes review covering array-backed stack push/pop guards.
 
+### Pointer const-correctness & arithmetic (empty/single-element checks)
+
+- **Date:** 2026-10-26
+- **Area:** `sys/pointers`
+- **Focus:** Applied empty/single-element checks review covering pointer const-correctness & arithmetic.
+
