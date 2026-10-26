@@ -1772,3 +1772,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied undefined-behavior checklist review covering singly linked list pointer updates.
 
+### Struct padding & alignment checks (concept comparison table)
+
+- **Date:** 2026-10-26
+- **Area:** `sys/structs`
+- **Focus:** Applied concept comparison table review covering struct padding & alignment checks.
+
