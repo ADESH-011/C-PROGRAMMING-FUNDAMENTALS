@@ -236,3 +236,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ternary-readability`
 - **Note:** Reserve `?:` for simple value selection and prefer `if`/`else` for multi-branch state mutations.
 
+## CH-01-Intro time and space complexity
+
+- **Date:** 2026-10-26
+- **Topic:** `ch-01-intro-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-01-Intro` (hello-world I/O and exit codes).
+
