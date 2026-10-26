@@ -1754,3 +1754,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied readability notes review covering bitmask flag extraction & shifting.
 
+### Singly linked list pointer updates (header prototype contract)
+
+- **Date:** 2026-10-26
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied header prototype contract review covering singly linked list pointer updates.
+
