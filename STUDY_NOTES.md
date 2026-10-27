@@ -260,3 +260,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ring-buffer`
 - **Note:** Track head, tail, and count modulo capacity so enqueue and dequeue stay O(1) with zero shifting.
 
+## PROJECT-08 review: memory cleanup on early-return error paths
+
+- **Date:** 2026-10-27
+- **Topic:** `project-08-review`
+- **Note:** Documented walkthrough checklist for `PROJECT-08` focusing on memory cleanup on early-return error paths and clean `-Wall -Wextra` builds.
+
