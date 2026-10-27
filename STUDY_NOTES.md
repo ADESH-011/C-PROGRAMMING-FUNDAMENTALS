@@ -254,3 +254,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `float-epsilon`
 - **Note:** Avoid direct `==` on `float`/`double`; compare `fabs(a - b) < eps` to tolerate binary rounding drift.
 
+## Circular queue index wraparound
+
+- **Date:** 2026-10-27
+- **Topic:** `ring-buffer`
+- **Note:** Track head, tail, and count modulo capacity so enqueue and dequeue stay O(1) with zero shifting.
+
