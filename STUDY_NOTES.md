@@ -248,3 +248,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-04-conditionals-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-04-Conditionals` regarding branch coverage and edge cases and how to diagnose them with `-g` and sanitizers.
 
+## Comparing floating-point numbers
+
+- **Date:** 2026-10-27
+- **Topic:** `float-epsilon`
+- **Note:** Avoid direct `==` on `float`/`double`; compare `fabs(a - b) < eps` to tolerate binary rounding drift.
+
