@@ -302,3 +302,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `dangling-else`
 - **Note:** Always brace single-statement `if`/`else` blocks so future edits cannot silently detach control flow.
 
+## CH-02-Variables review: type ranges and sizeof inspection
+
+- **Date:** 2026-10-29
+- **Topic:** `ch-02-variables-review`
+- **Note:** Documented walkthrough checklist for `CH-02-Variables` focusing on type ranges and sizeof inspection and clean `-Wall -Wextra` builds.
+
