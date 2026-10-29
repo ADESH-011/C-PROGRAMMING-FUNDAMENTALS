@@ -284,3 +284,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-08-arrays-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-08-Arrays`: empty input, boundary lengths, and clean return codes.
 
+## CH-11-File-IO review: line counting and CSV record parsing
+
+- **Date:** 2026-10-29
+- **Topic:** `ch-11-file-io-review`
+- **Note:** Documented walkthrough checklist for `CH-11-File-IO` focusing on line counting and CSV record parsing and clean `-Wall -Wextra` builds.
+
