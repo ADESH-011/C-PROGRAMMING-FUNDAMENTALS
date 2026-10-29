@@ -290,3 +290,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-11-file-io-review`
 - **Note:** Documented walkthrough checklist for `CH-11-File-IO` focusing on line counting and CSV record parsing and clean `-Wall -Wextra` builds.
 
+## File-local helper functions
+
+- **Date:** 2026-10-29
+- **Topic:** `static-linkage`
+- **Note:** Mark module-private helpers `static` to limit symbol visibility and avoid link-time name collisions.
+
