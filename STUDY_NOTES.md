@@ -272,3 +272,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-07-pointers-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-07-Pointers` (pointer swapping and address tracing).
 
+## Avoiding unbounded VLAs
+
+- **Date:** 2026-10-29
+- **Topic:** `vla-tradeoffs`
+- **Note:** Prefer heap allocation via `calloc` or bounded stack arrays over VLAs to prevent silent stack overflows.
+
