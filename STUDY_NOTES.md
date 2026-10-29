@@ -296,3 +296,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `static-linkage`
 - **Note:** Mark module-private helpers `static` to limit symbol visibility and avoid link-time name collisions.
 
+## Preventing dangling else ambiguities
+
+- **Date:** 2026-10-29
+- **Topic:** `dangling-else`
+- **Note:** Always brace single-statement `if`/`else` blocks so future edits cannot silently detach control flow.
+
