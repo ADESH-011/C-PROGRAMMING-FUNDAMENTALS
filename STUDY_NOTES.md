@@ -278,3 +278,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `vla-tradeoffs`
 - **Note:** Prefer heap allocation via `calloc` or bounded stack arrays over VLAs to prevent silent stack overflows.
 
+## CH-08-Arrays edge-case checklist
+
+- **Date:** 2026-10-29
+- **Topic:** `ch-08-arrays-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-08-Arrays`: empty input, boundary lengths, and clean return codes.
+
