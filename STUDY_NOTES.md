@@ -308,3 +308,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-02-variables-review`
 - **Note:** Documented walkthrough checklist for `CH-02-Variables` focusing on type ranges and sizeof inspection and clean `-Wall -Wextra` builds.
 
+## Modifying caller pointers via T**
+
+- **Date:** 2026-10-30
+- **Topic:** `double-ptr`
+- **Note:** Use `Node **head` in linked-list insert/delete helpers to unify empty-list and non-empty head updates.
+
