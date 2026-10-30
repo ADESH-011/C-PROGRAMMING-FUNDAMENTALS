@@ -326,3 +326,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `two-pointer`
 - **Note:** Reverse slices, deduplicate sorted data, and partition elements in O(1) extra space with two indices.
 
+## CH-10-Structures common C pitfalls
+
+- **Date:** 2026-10-30
+- **Topic:** `ch-10-structures-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-10-Structures` regarding nested records and array-of-structs sorting and how to diagnose them with `-g` and sanitizers.
+
