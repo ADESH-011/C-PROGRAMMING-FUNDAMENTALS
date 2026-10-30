@@ -344,3 +344,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-12-dynamic-memory-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-12-Dynamic-Memory` (dynamic vector growth and cleanup paths).
 
+## Testing read results instead of feof
+
+- **Date:** 2026-10-30
+- **Topic:** `feof-pitfall`
+- **Note:** Drive read loops from `fgets`/`fread` return values; `feof` only becomes true after an attempted read fails.
+
