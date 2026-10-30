@@ -320,3 +320,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `tagged-union`
 - **Note:** Pair an `enum` discriminator tag with a `union` payload so callers always inspect the active member safely.
 
+## In-place array partitioning
+
+- **Date:** 2026-10-30
+- **Topic:** `two-pointer`
+- **Note:** Reverse slices, deduplicate sorted data, and partition elements in O(1) extra space with two indices.
+
