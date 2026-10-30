@@ -332,3 +332,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-10-structures-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-10-Structures` regarding nested records and array-of-structs sorting and how to diagnose them with `-g` and sanitizers.
 
+## CH-09-Strings edge-case checklist
+
+- **Date:** 2026-10-30
+- **Topic:** `ch-09-strings-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-09-Strings`: empty input, boundary lengths, and clean return codes.
+
