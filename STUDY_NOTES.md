@@ -338,3 +338,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-09-strings-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-09-Strings`: empty input, boundary lengths, and clean return codes.
 
+## CH-12-Dynamic-Memory time and space complexity
+
+- **Date:** 2026-10-30
+- **Topic:** `ch-12-dynamic-memory-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-12-Dynamic-Memory` (dynamic vector growth and cleanup paths).
+
