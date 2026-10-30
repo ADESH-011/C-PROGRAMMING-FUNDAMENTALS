@@ -314,3 +314,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `double-ptr`
 - **Note:** Use `Node **head` in linked-list insert/delete helpers to unify empty-list and non-empty head updates.
 
+## Representing variants with tagged unions
+
+- **Date:** 2026-10-30
+- **Topic:** `tagged-union`
+- **Note:** Pair an `enum` discriminator tag with a `union` payload so callers always inspect the active member safely.
+
