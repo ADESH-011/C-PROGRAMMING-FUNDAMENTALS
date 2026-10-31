@@ -356,3 +356,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-02-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `PROJECT-02`: empty input, boundary lengths, and clean return codes.
 
+## PROJECT-02 review: error handling on malformed user input
+
+- **Date:** 2026-10-31
+- **Topic:** `project-02-review`
+- **Note:** Documented walkthrough checklist for `PROJECT-02` focusing on error handling on malformed user input and clean `-Wall -Wextra` builds.
+
