@@ -362,3 +362,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-02-review`
 - **Note:** Documented walkthrough checklist for `PROJECT-02` focusing on error handling on malformed user input and clean `-Wall -Wextra` builds.
 
+## CH-07-Pointers edge-case checklist
+
+- **Date:** 2026-10-31
+- **Topic:** `ch-07-pointers-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-07-Pointers`: empty input, boundary lengths, and clean return codes.
+
