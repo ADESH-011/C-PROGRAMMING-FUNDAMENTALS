@@ -350,3 +350,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `feof-pitfall`
 - **Note:** Drive read loops from `fgets`/`fread` return values; `feof` only becomes true after an attempted read fails.
 
+## PROJECT-02 edge-case checklist
+
+- **Date:** 2026-10-31
+- **Topic:** `project-02-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `PROJECT-02`: empty input, boundary lengths, and clean return codes.
+
