@@ -1802,3 +1802,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied readability notes review covering 2d matrix transpose & boundary walk.
 
+### Array-backed stack push/pop guards (memory layout & locality)
+
+- **Date:** 2026-11-01
+- **Area:** `dsa/stack`
+- **Focus:** Applied memory layout & locality review covering array-backed stack push/pop guards.
+
