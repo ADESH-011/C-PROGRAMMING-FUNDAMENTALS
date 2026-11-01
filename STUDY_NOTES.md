@@ -368,3 +368,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-07-pointers-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-07-Pointers`: empty input, boundary lengths, and clean return codes.
 
+## CH-05-Loops common C pitfalls
+
+- **Date:** 2026-11-01
+- **Topic:** `ch-05-loops-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-05-Loops` regarding nested pattern loops and termination proofs and how to diagnose them with `-g` and sanitizers.
+
