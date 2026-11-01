@@ -1796,3 +1796,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied empty/single-element checks review covering pointer const-correctness & arithmetic.
 
+### 2D matrix transpose & boundary walk (readability notes)
+
+- **Date:** 2026-11-01
+- **Area:** `dsa/matrix`
+- **Focus:** Applied readability notes review covering 2d matrix transpose & boundary walk.
+
