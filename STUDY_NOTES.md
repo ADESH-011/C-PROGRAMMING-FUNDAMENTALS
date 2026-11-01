@@ -1814,3 +1814,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied helper extraction notes review covering binary search lower/upper bounds.
 
+### Heap allocation & cleanup path audits (readability notes)
+
+- **Date:** 2026-11-01
+- **Area:** `sys/malloc`
+- **Focus:** Applied readability notes review covering heap allocation & cleanup path audits.
+
