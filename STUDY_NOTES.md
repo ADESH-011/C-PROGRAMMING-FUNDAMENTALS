@@ -380,3 +380,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `prefix-sums`
 - **Note:** Precompute cumulative totals in O(n) so repeated subarray sum queries answer in O(1).
 
+## CH-12-Dynamic-Memory review: dynamic vector growth and cleanup paths
+
+- **Date:** 2026-11-01
+- **Topic:** `ch-12-dynamic-memory-review`
+- **Note:** Documented walkthrough checklist for `CH-12-Dynamic-Memory` focusing on dynamic vector growth and cleanup paths and clean `-Wall -Wextra` builds.
+
