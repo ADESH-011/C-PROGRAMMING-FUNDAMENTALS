@@ -1808,3 +1808,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied memory layout & locality review covering array-backed stack push/pop guards.
 
+### Binary search lower/upper bounds (helper extraction notes)
+
+- **Date:** 2026-11-01
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied helper extraction notes review covering binary search lower/upper bounds.
+
