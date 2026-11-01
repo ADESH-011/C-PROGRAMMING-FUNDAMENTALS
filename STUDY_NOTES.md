@@ -1820,3 +1820,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied readability notes review covering heap allocation & cleanup path audits.
 
+### In-place string reversal & trimming (reference summary)
+
+- **Date:** 2026-11-01
+- **Area:** `dsa/strings`
+- **Focus:** Applied reference summary review covering in-place string reversal & trimming.
+
