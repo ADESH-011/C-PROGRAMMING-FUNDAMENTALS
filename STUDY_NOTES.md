@@ -404,3 +404,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-01-intro-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-01-Intro`: empty input, boundary lengths, and clean return codes.
 
+## CH-09-Strings time and space complexity
+
+- **Date:** 2026-11-03
+- **Topic:** `ch-09-strings-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-09-Strings` (manual strlen, strcmp, and whitespace trimming).
+
