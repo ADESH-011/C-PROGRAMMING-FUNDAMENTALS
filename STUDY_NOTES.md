@@ -398,3 +398,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-03-instructions-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-03-Instructions` (expression evaluation order and casting).
 
+## CH-01-Intro edge-case checklist
+
+- **Date:** 2026-11-03
+- **Topic:** `ch-01-intro-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-01-Intro`: empty input, boundary lengths, and clean return codes.
+
