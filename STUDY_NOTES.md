@@ -386,3 +386,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-12-dynamic-memory-review`
 - **Note:** Documented walkthrough checklist for `CH-12-Dynamic-Memory` focusing on dynamic vector growth and cleanup paths and clean `-Wall -Wextra` builds.
 
+## CH-12-Dynamic-Memory edge-case checklist
+
+- **Date:** 2026-11-03
+- **Topic:** `ch-12-dynamic-memory-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-12-Dynamic-Memory`: empty input, boundary lengths, and clean return codes.
+
