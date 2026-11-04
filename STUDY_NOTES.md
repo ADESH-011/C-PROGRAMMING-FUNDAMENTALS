@@ -422,3 +422,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-04-conditionals-review`
 - **Note:** Documented walkthrough checklist for `CH-04-Conditionals` focusing on branch coverage and edge cases and clean `-Wall -Wextra` builds.
 
+## CH-08-Arrays common C pitfalls
+
+- **Date:** 2026-11-04
+- **Topic:** `ch-08-arrays-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-08-Arrays` regarding linear search, binary search, and matrix ops and how to diagnose them with `-g` and sanitizers.
+
