@@ -416,3 +416,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `tail-iteration`
 - **Note:** Replace deep tail-recursive traversals with iterative `while` loops to guarantee O(1) stack memory.
 
+## CH-04-Conditionals review: branch coverage and edge cases
+
+- **Date:** 2026-11-04
+- **Topic:** `ch-04-conditionals-review`
+- **Note:** Documented walkthrough checklist for `CH-04-Conditionals` focusing on branch coverage and edge cases and clean `-Wall -Wextra` builds.
+
