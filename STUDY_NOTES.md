@@ -440,3 +440,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-02-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-02` (error handling on malformed user input).
 
+## CH-02-Variables time and space complexity
+
+- **Date:** 2026-11-06
+- **Topic:** `ch-02-variables-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-02-Variables` (type ranges and sizeof inspection).
+
