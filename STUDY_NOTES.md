@@ -434,3 +434,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-09-pitfalls`
 - **Note:** Captured common mistakes seen in `PROJECT-09` regarding test cases for boundary numeric inputs and how to diagnose them with `-g` and sanitizers.
 
+## PROJECT-02 time and space complexity
+
+- **Date:** 2026-11-06
+- **Topic:** `project-02-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-02` (error handling on malformed user input).
+
