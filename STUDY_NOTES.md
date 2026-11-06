@@ -428,3 +428,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-08-arrays-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-08-Arrays` regarding linear search, binary search, and matrix ops and how to diagnose them with `-g` and sanitizers.
 
+## PROJECT-09 common C pitfalls
+
+- **Date:** 2026-11-06
+- **Topic:** `project-09-pitfalls`
+- **Note:** Captured common mistakes seen in `PROJECT-09` regarding test cases for boundary numeric inputs and how to diagnose them with `-g` and sanitizers.
+
