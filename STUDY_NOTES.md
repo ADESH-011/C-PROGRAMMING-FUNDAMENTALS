@@ -1844,3 +1844,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied memory layout & locality review covering 2d matrix transpose & boundary walk.
 
+### Clean -Wall -Wextra -Wpedantic passes (dry-run trace example)
+
+- **Date:** 2026-11-07
+- **Area:** `qa/warnings`
+- **Focus:** Applied dry-run trace example review covering clean -wall -wextra -wpedantic passes.
+
