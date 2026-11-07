@@ -446,3 +446,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-02-variables-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-02-Variables` (type ranges and sizeof inspection).
 
+## Safe realloc via temporary pointer
+
+- **Date:** 2026-11-07
+- **Topic:** `realloc-temp`
+- **Note:** Assign `tmp = realloc(p, new_sz)` and only overwrite `p` on success so the original block isn't leaked on failure.
+
