@@ -1832,3 +1832,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied overflow & NULL guards review covering leak & uninitialized-read checklists.
 
+### Bitmask flag extraction & shifting (memory layout & locality)
+
+- **Date:** 2026-11-07
+- **Area:** `sys/bitwise`
+- **Focus:** Applied memory layout & locality review covering bitmask flag extraction & shifting.
+
