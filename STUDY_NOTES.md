@@ -1850,3 +1850,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied dry-run trace example review covering clean -wall -wextra -wpedantic passes.
 
+### 2D matrix transpose & boundary walk (header prototype contract)
+
+- **Date:** 2026-11-07
+- **Area:** `dsa/matrix`
+- **Focus:** Applied header prototype contract review covering 2d matrix transpose & boundary walk.
+
