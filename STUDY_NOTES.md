@@ -1838,3 +1838,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied memory layout & locality review covering bitmask flag extraction & shifting.
 
+### 2D matrix transpose & boundary walk (memory layout & locality)
+
+- **Date:** 2026-11-07
+- **Area:** `dsa/matrix`
+- **Focus:** Applied memory layout & locality review covering 2d matrix transpose & boundary walk.
+
