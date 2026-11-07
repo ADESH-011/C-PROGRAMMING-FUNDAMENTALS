@@ -1826,3 +1826,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied reference summary review covering in-place string reversal & trimming.
 
+### Leak & uninitialized-read checklists (overflow & NULL guards)
+
+- **Date:** 2026-11-07
+- **Area:** `qa/valgrind`
+- **Focus:** Applied overflow & NULL guards review covering leak & uninitialized-read checklists.
+
