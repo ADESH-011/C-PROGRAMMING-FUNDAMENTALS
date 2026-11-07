@@ -452,3 +452,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `realloc-temp`
 - **Note:** Assign `tmp = realloc(p, new_sz)` and only overwrite `p` on success so the original block isn't leaked on failure.
 
+## Robust integer parsing with strtol
+
+- **Date:** 2026-11-07
+- **Topic:** `strtol-parse`
+- **Note:** Check `errno == ERANGE`, `end != str`, and `*end == '\0'` instead of trusting `atoi` on untrusted strings.
+
