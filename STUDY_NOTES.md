@@ -1856,3 +1856,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied header prototype contract review covering 2d matrix transpose & boundary walk.
 
+### Buffered fread/fwrite error handling (readability notes)
+
+- **Date:** 2026-11-07
+- **Area:** `sys/file-io`
+- **Focus:** Applied readability notes review covering buffered fread/fwrite error handling.
+
