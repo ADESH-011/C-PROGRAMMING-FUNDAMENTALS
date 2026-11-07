@@ -1862,3 +1862,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied readability notes review covering buffered fread/fwrite error handling.
 
+### Heap allocation & cleanup path audits (header prototype contract)
+
+- **Date:** 2026-11-07
+- **Area:** `sys/malloc`
+- **Focus:** Applied header prototype contract review covering heap allocation & cleanup path audits.
+
