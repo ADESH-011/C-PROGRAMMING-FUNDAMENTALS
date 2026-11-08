@@ -464,3 +464,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `binary-io`
 - **Note:** Write explicit byte order fields rather than dumping raw host-endian structs directly with `fwrite`.
 
+## Avoiding hidden state in strtok
+
+- **Date:** 2026-11-08
+- **Topic:** `strtok-reentrant`
+- **Note:** Remember `strtok` mutates input buffers and holds static state; prefer `strtok_r` or manual `strchr` scanning.
+
