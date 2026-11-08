@@ -458,3 +458,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `strtol-parse`
 - **Note:** Check `errno == ERANGE`, `end != str`, and `*end == '\0'` instead of trusting `atoi` on untrusted strings.
 
+## Portable binary serialization
+
+- **Date:** 2026-11-08
+- **Topic:** `binary-io`
+- **Note:** Write explicit byte order fields rather than dumping raw host-endian structs directly with `fwrite`.
+
