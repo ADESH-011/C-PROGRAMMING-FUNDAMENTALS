@@ -470,3 +470,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `strtok-reentrant`
 - **Note:** Remember `strtok` mutates input buffers and holds static state; prefer `strtok_r` or manual `strchr` scanning.
 
+## PROJECT-09 edge-case checklist
+
+- **Date:** 2026-11-09
+- **Topic:** `project-09-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `PROJECT-09`: empty input, boundary lengths, and clean return codes.
+
