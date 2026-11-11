@@ -488,3 +488,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `merge-sort`
 - **Note:** Allocate one scratch buffer up front rather than calling `malloc` inside every recursive merge step.
 
+## CH-11-File-IO common C pitfalls
+
+- **Date:** 2026-11-11
+- **Topic:** `ch-11-file-io-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-11-File-IO` regarding line counting and CSV record parsing and how to diagnose them with `-g` and sanitizers.
+
