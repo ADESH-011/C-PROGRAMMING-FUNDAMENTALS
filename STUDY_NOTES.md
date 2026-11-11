@@ -506,3 +506,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `padding-align`
 - **Note:** Order struct members from largest alignment to smallest to minimize internal padding bytes.
 
+## PROJECT-03 common C pitfalls
+
+- **Date:** 2026-11-11
+- **Topic:** `project-03-pitfalls`
+- **Note:** Captured common mistakes seen in `PROJECT-03` regarding modularizing display formatting helpers and how to diagnose them with `-g` and sanitizers.
+
