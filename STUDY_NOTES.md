@@ -500,3 +500,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `asan-ubsan`
 - **Note:** Test dynamic memory exercises with `-fsanitize=address,undefined -g -O1` to trap leaks and out-of-bounds reads.
 
+## Struct padding and member ordering
+
+- **Date:** 2026-11-11
+- **Topic:** `padding-align`
+- **Note:** Order struct members from largest alignment to smallest to minimize internal padding bytes.
+
