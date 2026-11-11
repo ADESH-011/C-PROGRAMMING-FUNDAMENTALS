@@ -494,3 +494,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-11-file-io-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-11-File-IO` regarding line counting and CSV record parsing and how to diagnose them with `-g` and sanitizers.
 
+## Running AddressSanitizer and UBSan
+
+- **Date:** 2026-11-11
+- **Topic:** `asan-ubsan`
+- **Note:** Test dynamic memory exercises with `-fsanitize=address,undefined -g -O1` to trap leaks and out-of-bounds reads.
+
