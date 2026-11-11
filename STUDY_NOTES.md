@@ -476,3 +476,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-09-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `PROJECT-09`: empty input, boundary lengths, and clean return codes.
 
+## Insertion sort for small arrays
+
+- **Date:** 2026-11-11
+- **Topic:** `insertion-sort`
+- **Note:** Fast on nearly sorted or tiny slices (<32 items) thanks to contiguous writes and minimal branch overhead.
+
