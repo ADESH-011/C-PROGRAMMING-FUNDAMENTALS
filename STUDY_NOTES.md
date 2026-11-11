@@ -482,3 +482,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `insertion-sort`
 - **Note:** Fast on nearly sorted or tiny slices (<32 items) thanks to contiguous writes and minimal branch overhead.
 
+## Stable merge sort buffer reuse
+
+- **Date:** 2026-11-11
+- **Topic:** `merge-sort`
+- **Note:** Allocate one scratch buffer up front rather than calling `malloc` inside every recursive merge step.
+
