@@ -524,3 +524,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-03-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-03` (modularizing display formatting helpers).
 
+## CH-05-Loops time and space complexity
+
+- **Date:** 2026-11-12
+- **Topic:** `ch-05-loops-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-05-Loops` (nested pattern loops and termination proofs).
+
