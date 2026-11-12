@@ -512,3 +512,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-03-pitfalls`
 - **Note:** Captured common mistakes seen in `PROJECT-03` regarding modularizing display formatting helpers and how to diagnose them with `-g` and sanitizers.
 
+## CH-03-Instructions edge-case checklist
+
+- **Date:** 2026-11-12
+- **Topic:** `ch-03-instructions-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-03-Instructions`: empty input, boundary lengths, and clean return codes.
+
