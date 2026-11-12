@@ -518,3 +518,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-03-instructions-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-03-Instructions`: empty input, boundary lengths, and clean return codes.
 
+## PROJECT-03 time and space complexity
+
+- **Date:** 2026-11-12
+- **Topic:** `project-03-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-03` (modularizing display formatting helpers).
+
