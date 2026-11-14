@@ -536,3 +536,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `gcc-pipeline`
 - **Note:** Trace preprocessing (`-E`), assembly (`-S`), object compilation (`-c`), and linking for multi-file builds.
 
+## PROJECT-05 review: file persistence edge cases on empty files
+
+- **Date:** 2026-11-14
+- **Topic:** `project-05-review`
+- **Note:** Documented walkthrough checklist for `PROJECT-05` focusing on file persistence edge cases on empty files and clean `-Wall -Wextra` builds.
+
