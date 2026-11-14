@@ -542,3 +542,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-05-review`
 - **Note:** Documented walkthrough checklist for `PROJECT-05` focusing on file persistence edge cases on empty files and clean `-Wall -Wextra` builds.
 
+## PROJECT-04 time and space complexity
+
+- **Date:** 2026-11-14
+- **Topic:** `project-04-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-04` (bounds checking on array-backed storage).
+
