@@ -548,3 +548,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-04-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-04` (bounds checking on array-backed storage).
 
+## Managing recursion stack depth
+
+- **Date:** 2026-11-15
+- **Topic:** `recursion-stack`
+- **Note:** Ensure every recursive function has a strict base case that reduces problem size and check stack limits on deep trees.
+
