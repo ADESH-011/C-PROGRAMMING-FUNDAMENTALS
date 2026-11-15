@@ -554,3 +554,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `recursion-stack`
 - **Note:** Ensure every recursive function has a strict base case that reduces problem size and check stack limits on deep trees.
 
+## Tracking loop invariants in searches
+
+- **Date:** 2026-11-15
+- **Topic:** `loop-invariants`
+- **Note:** Verify `low <= high` and midpoint formula `low + (high - low) / 2` to prevent index overflow in binary search.
+
