@@ -1910,3 +1910,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied undefined-behavior checklist review covering clean -wall -wextra -wpedantic passes.
 
+### Command-line argv/strtol validation (overflow & NULL guards)
+
+- **Date:** 2026-11-16
+- **Area:** `sys/cli`
+- **Focus:** Applied overflow & NULL guards review covering command-line argv/strtol validation.
+
