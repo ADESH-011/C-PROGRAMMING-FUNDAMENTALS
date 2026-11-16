@@ -1916,3 +1916,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied overflow & NULL guards review covering command-line argv/strtol validation.
 
+### Leak & uninitialized-read checklists (GDB inspection commands)
+
+- **Date:** 2026-11-16
+- **Area:** `qa/valgrind`
+- **Focus:** Applied GDB inspection commands review covering leak & uninitialized-read checklists.
+
