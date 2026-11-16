@@ -560,3 +560,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `loop-invariants`
 - **Note:** Verify `low <= high` and midpoint formula `low + (high - low) / 2` to prevent index overflow in binary search.
 
+## PROJECT-05 time and space complexity
+
+- **Date:** 2026-11-16
+- **Topic:** `project-05-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-05` (file persistence edge cases on empty files).
+
