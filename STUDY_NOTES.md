@@ -1880,3 +1880,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied concept comparison table review covering pointer const-correctness & arithmetic.
 
+### Struct padding & alignment checks (empty/single-element checks)
+
+- **Date:** 2026-11-16
+- **Area:** `sys/structs`
+- **Focus:** Applied empty/single-element checks review covering struct padding & alignment checks.
+
