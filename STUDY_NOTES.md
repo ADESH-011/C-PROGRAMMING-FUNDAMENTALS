@@ -1898,3 +1898,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied readability notes review covering pointer const-correctness & arithmetic.
 
+### Selection, insertion & merge sort traces (helper extraction notes)
+
+- **Date:** 2026-11-16
+- **Area:** `dsa/sorting`
+- **Focus:** Applied helper extraction notes review covering selection, insertion & merge sort traces.
+
