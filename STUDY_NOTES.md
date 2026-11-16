@@ -1874,3 +1874,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied helper extraction notes review covering circular queue wraparound arithmetic.
 
+### Pointer const-correctness & arithmetic (concept comparison table)
+
+- **Date:** 2026-11-16
+- **Area:** `sys/pointers`
+- **Focus:** Applied concept comparison table review covering pointer const-correctness & arithmetic.
+
