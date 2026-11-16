@@ -1922,3 +1922,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied GDB inspection commands review covering leak & uninitialized-read checklists.
 
+### Pointer const-correctness & arithmetic (overflow & NULL guards)
+
+- **Date:** 2026-11-16
+- **Area:** `sys/pointers`
+- **Focus:** Applied overflow & NULL guards review covering pointer const-correctness & arithmetic.
+
