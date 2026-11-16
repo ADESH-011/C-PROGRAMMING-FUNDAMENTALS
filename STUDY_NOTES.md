@@ -1892,3 +1892,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/linked-list`
 - **Focus:** Applied readability notes review covering singly linked list pointer updates.
 
+### Pointer const-correctness & arithmetic (readability notes)
+
+- **Date:** 2026-11-16
+- **Area:** `sys/pointers`
+- **Focus:** Applied readability notes review covering pointer const-correctness & arithmetic.
+
