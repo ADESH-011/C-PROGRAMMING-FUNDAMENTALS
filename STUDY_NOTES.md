@@ -1886,3 +1886,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied empty/single-element checks review covering struct padding & alignment checks.
 
+### Singly linked list pointer updates (readability notes)
+
+- **Date:** 2026-11-16
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied readability notes review covering singly linked list pointer updates.
+
