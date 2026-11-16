@@ -1868,3 +1868,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied header prototype contract review covering heap allocation & cleanup path audits.
 
+### Circular queue wraparound arithmetic (helper extraction notes)
+
+- **Date:** 2026-11-16
+- **Area:** `dsa/queue`
+- **Focus:** Applied helper extraction notes review covering circular queue wraparound arithmetic.
+
