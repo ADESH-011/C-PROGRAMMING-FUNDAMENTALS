@@ -1904,3 +1904,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied helper extraction notes review covering selection, insertion & merge sort traces.
 
+### Clean -Wall -Wextra -Wpedantic passes (undefined-behavior checklist)
+
+- **Date:** 2026-11-16
+- **Area:** `qa/warnings`
+- **Focus:** Applied undefined-behavior checklist review covering clean -wall -wextra -wpedantic passes.
+
