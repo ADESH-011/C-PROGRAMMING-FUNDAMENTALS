@@ -1934,3 +1934,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied readability notes review covering array rotation & reversal.
 
+### Pointer const-correctness & arithmetic (memory layout & locality)
+
+- **Date:** 2026-11-17
+- **Area:** `sys/pointers`
+- **Focus:** Applied memory layout & locality review covering pointer const-correctness & arithmetic.
+
