@@ -578,3 +578,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `fgets-newline`
 - **Note:** Replace `gets` with `fgets(buf, sizeof buf, stdin)` and strip trailing `\n` using `strcspn(buf, "\n")`.
 
+## CH-06-Functions edge-case checklist
+
+- **Date:** 2026-11-17
+- **Topic:** `ch-06-functions-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-06-Functions`: empty input, boundary lengths, and clean return codes.
+
