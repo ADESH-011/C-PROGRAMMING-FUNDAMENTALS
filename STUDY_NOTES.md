@@ -1964,3 +1964,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied reference summary review covering binary search lower/upper bounds.
 
+### Command-line argv/strtol validation (helper extraction notes)
+
+- **Date:** 2026-11-17
+- **Area:** `sys/cli`
+- **Focus:** Applied helper extraction notes review covering command-line argv/strtol validation.
+
