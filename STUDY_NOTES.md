@@ -1940,3 +1940,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied memory layout & locality review covering pointer const-correctness & arithmetic.
 
+### Clean -Wall -Wextra -Wpedantic passes (concept comparison table)
+
+- **Date:** 2026-11-17
+- **Area:** `qa/warnings`
+- **Focus:** Applied concept comparison table review covering clean -wall -wextra -wpedantic passes.
+
