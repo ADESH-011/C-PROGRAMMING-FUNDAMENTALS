@@ -572,3 +572,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-06-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-06` (menu loop exit safety and buffer clearing).
 
+## Safe line reads with fgets
+
+- **Date:** 2026-11-17
+- **Topic:** `fgets-newline`
+- **Note:** Replace `gets` with `fgets(buf, sizeof buf, stdin)` and strip trailing `\n` using `strcspn(buf, "\n")`.
+
