@@ -566,3 +566,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-05-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-05` (file persistence edge cases on empty files).
 
+## PROJECT-06 time and space complexity
+
+- **Date:** 2026-11-17
+- **Topic:** `project-06-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-06` (menu loop exit safety and buffer clearing).
+
