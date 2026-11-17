@@ -1958,3 +1958,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied boundary test cases review covering leak & uninitialized-read checklists.
 
+### Binary search lower/upper bounds (reference summary)
+
+- **Date:** 2026-11-17
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied reference summary review covering binary search lower/upper bounds.
+
