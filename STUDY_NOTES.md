@@ -584,3 +584,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-06-functions-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-06-Functions`: empty input, boundary lengths, and clean return codes.
 
+## Iterative linked-list reversal
+
+- **Date:** 2026-11-17
+- **Topic:** `linked-list`
+- **Note:** Track `prev`, `curr`, and `next` pointers carefully to reverse singly linked lists in O(n) time and O(1) space.
+
