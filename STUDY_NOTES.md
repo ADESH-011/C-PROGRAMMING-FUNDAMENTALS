@@ -1952,3 +1952,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/valgrind`
 - **Focus:** Applied concept comparison table review covering leak & uninitialized-read checklists.
 
+### Leak & uninitialized-read checklists (boundary test cases)
+
+- **Date:** 2026-11-17
+- **Area:** `qa/valgrind`
+- **Focus:** Applied boundary test cases review covering leak & uninitialized-read checklists.
+
