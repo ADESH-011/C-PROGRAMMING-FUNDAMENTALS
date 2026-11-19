@@ -1982,3 +1982,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied boundary test cases review covering selection, insertion & merge sort traces.
 
+### Command-line argv/strtol validation (header prototype contract)
+
+- **Date:** 2026-11-19
+- **Area:** `sys/cli`
+- **Focus:** Applied header prototype contract review covering command-line argv/strtol validation.
+
