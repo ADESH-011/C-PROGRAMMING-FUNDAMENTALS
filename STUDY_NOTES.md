@@ -2006,3 +2006,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied readability notes review covering binary search lower/upper bounds.
 
+### Clean -Wall -Wextra -Wpedantic passes (helper extraction notes)
+
+- **Date:** 2026-11-19
+- **Area:** `qa/warnings`
+- **Focus:** Applied helper extraction notes review covering clean -wall -wextra -wpedantic passes.
+
