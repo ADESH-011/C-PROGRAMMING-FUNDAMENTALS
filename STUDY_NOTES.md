@@ -1988,3 +1988,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied header prototype contract review covering command-line argv/strtol validation.
 
+### Binary search lower/upper bounds (undefined-behavior checklist)
+
+- **Date:** 2026-11-19
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied undefined-behavior checklist review covering binary search lower/upper bounds.
+
