@@ -1976,3 +1976,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied readability notes review covering in-place string reversal & trimming.
 
+### Selection, insertion & merge sort traces (boundary test cases)
+
+- **Date:** 2026-11-19
+- **Area:** `dsa/sorting`
+- **Focus:** Applied boundary test cases review covering selection, insertion & merge sort traces.
+
