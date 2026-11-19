@@ -2012,3 +2012,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied helper extraction notes review covering clean -wall -wextra -wpedantic passes.
 
+### Bitmask flag extraction & shifting (header prototype contract)
+
+- **Date:** 2026-11-19
+- **Area:** `sys/bitwise`
+- **Focus:** Applied header prototype contract review covering bitmask flag extraction & shifting.
+
