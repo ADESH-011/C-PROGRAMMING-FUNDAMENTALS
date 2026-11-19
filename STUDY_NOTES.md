@@ -590,3 +590,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `linked-list`
 - **Note:** Track `prev`, `curr`, and `next` pointers carefully to reverse singly linked lists in O(n) time and O(1) space.
 
+## CH-04-Conditionals time and space complexity
+
+- **Date:** 2026-11-19
+- **Topic:** `ch-04-conditionals-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-04-Conditionals` (branch coverage and edge cases).
+
