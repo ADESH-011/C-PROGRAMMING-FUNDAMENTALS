@@ -2018,3 +2018,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied header prototype contract review covering bitmask flag extraction & shifting.
 
+### Array-backed stack push/pop guards (header prototype contract)
+
+- **Date:** 2026-11-19
+- **Area:** `dsa/stack`
+- **Focus:** Applied header prototype contract review covering array-backed stack push/pop guards.
+
