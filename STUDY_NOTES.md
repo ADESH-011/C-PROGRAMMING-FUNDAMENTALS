@@ -1994,3 +1994,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied undefined-behavior checklist review covering binary search lower/upper bounds.
 
+### Array-backed stack push/pop guards (time/space analysis)
+
+- **Date:** 2026-11-19
+- **Area:** `dsa/stack`
+- **Focus:** Applied time/space analysis review covering array-backed stack push/pop guards.
+
