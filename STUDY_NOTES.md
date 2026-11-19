@@ -1970,3 +1970,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/cli`
 - **Focus:** Applied helper extraction notes review covering command-line argv/strtol validation.
 
+### In-place string reversal & trimming (readability notes)
+
+- **Date:** 2026-11-19
+- **Area:** `dsa/strings`
+- **Focus:** Applied readability notes review covering in-place string reversal & trimming.
+
