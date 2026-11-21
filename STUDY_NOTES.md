@@ -596,3 +596,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-04-conditionals-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-04-Conditionals` (branch coverage and edge cases).
 
+## Pass-by-value vs pointer out-params
+
+- **Date:** 2026-11-21
+- **Topic:** `pass-by-value`
+- **Note:** Return small structs directly by value; pass pointers when mutating caller state or avoiding large copies.
+
