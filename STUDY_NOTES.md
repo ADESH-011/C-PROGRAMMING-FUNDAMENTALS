@@ -614,3 +614,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `malloc-sizeof`
 - **Note:** Write `T *p = malloc(n * sizeof *p)` so refactoring the pointer type never leaves a stale element size.
 
+## Array-to-pointer decay
+
+- **Date:** 2026-11-22
+- **Topic:** `array-decay`
+- **Note:** Pass explicit length `size_t n` alongside array parameters because `sizeof(arr)` inside functions returns pointer size.
+
