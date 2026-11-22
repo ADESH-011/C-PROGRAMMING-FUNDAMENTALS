@@ -602,3 +602,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `pass-by-value`
 - **Note:** Return small structs directly by value; pass pointers when mutating caller state or avoiding large copies.
 
+## CH-02-Variables common C pitfalls
+
+- **Date:** 2026-11-22
+- **Topic:** `ch-02-variables-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-02-Variables` regarding type ranges and sizeof inspection and how to diagnose them with `-g` and sanitizers.
+
