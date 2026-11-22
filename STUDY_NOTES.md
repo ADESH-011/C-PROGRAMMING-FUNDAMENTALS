@@ -608,3 +608,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-02-variables-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-02-Variables` regarding type ranges and sizeof inspection and how to diagnose them with `-g` and sanitizers.
 
+## Allocating with sizeof *ptr
+
+- **Date:** 2026-11-22
+- **Topic:** `malloc-sizeof`
+- **Note:** Write `T *p = malloc(n * sizeof *p)` so refactoring the pointer type never leaves a stale element size.
+
