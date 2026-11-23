@@ -632,3 +632,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `strict-flags`
 - **Note:** Compile exercises with `-Wall -Wextra -Wpedantic -Werror` to catch implicit conversions and unused values early.
 
+## CH-09-Strings review: manual strlen, strcmp, and whitespace trimming
+
+- **Date:** 2026-11-23
+- **Topic:** `ch-09-strings-review`
+- **Note:** Documented walkthrough checklist for `CH-09-Strings` focusing on manual strlen, strcmp, and whitespace trimming and clean `-Wall -Wextra` builds.
+
