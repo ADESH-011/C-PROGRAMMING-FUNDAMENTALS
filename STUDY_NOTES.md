@@ -2030,3 +2030,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied overflow & NULL guards review covering circular queue wraparound arithmetic.
 
+### 2D matrix transpose & boundary walk (dry-run trace example)
+
+- **Date:** 2026-11-23
+- **Area:** `dsa/matrix`
+- **Focus:** Applied dry-run trace example review covering 2d matrix transpose & boundary walk.
+
