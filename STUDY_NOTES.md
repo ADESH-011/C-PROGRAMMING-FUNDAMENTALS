@@ -2048,3 +2048,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied boundary test cases review covering array-backed stack push/pop guards.
 
+### Binary search lower/upper bounds (concept comparison table)
+
+- **Date:** 2026-11-23
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied concept comparison table review covering binary search lower/upper bounds.
+
