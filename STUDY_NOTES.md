@@ -626,3 +626,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `do-while-menus`
 - **Note:** Validate interactive CLI menus by checking `scanf` return count and flushing stray characters until `\n`.
 
+## Strict compiler warning flags
+
+- **Date:** 2026-11-23
+- **Topic:** `strict-flags`
+- **Note:** Compile exercises with `-Wall -Wextra -Wpedantic -Werror` to catch implicit conversions and unused values early.
+
