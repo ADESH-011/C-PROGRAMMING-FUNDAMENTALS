@@ -620,3 +620,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `array-decay`
 - **Note:** Pass explicit length `size_t n` alongside array parameters because `sizeof(arr)` inside functions returns pointer size.
 
+## Input loops with do-while
+
+- **Date:** 2026-11-23
+- **Topic:** `do-while-menus`
+- **Note:** Validate interactive CLI menus by checking `scanf` return count and flushing stray characters until `\n`.
+
