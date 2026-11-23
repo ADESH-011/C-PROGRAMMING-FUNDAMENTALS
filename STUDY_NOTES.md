@@ -2042,3 +2042,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied dry-run trace example review covering binary search lower/upper bounds.
 
+### Array-backed stack push/pop guards (boundary test cases)
+
+- **Date:** 2026-11-23
+- **Area:** `dsa/stack`
+- **Focus:** Applied boundary test cases review covering array-backed stack push/pop guards.
+
