@@ -2036,3 +2036,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied dry-run trace example review covering 2d matrix transpose & boundary walk.
 
+### Binary search lower/upper bounds (dry-run trace example)
+
+- **Date:** 2026-11-23
+- **Area:** `dsa/binary-search`
+- **Focus:** Applied dry-run trace example review covering binary search lower/upper bounds.
+
