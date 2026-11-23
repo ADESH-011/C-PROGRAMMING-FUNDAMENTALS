@@ -2024,3 +2024,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/stack`
 - **Focus:** Applied header prototype contract review covering array-backed stack push/pop guards.
 
+### Circular queue wraparound arithmetic (overflow & NULL guards)
+
+- **Date:** 2026-11-23
+- **Area:** `dsa/queue`
+- **Focus:** Applied overflow & NULL guards review covering circular queue wraparound arithmetic.
+
