@@ -644,3 +644,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `row-major`
 - **Note:** Iterate 2D arrays outer-row then inner-column (`a[i][j]`) so sequential reads hit contiguous cache lines.
 
+## Maximum subarray sum via Kadane
+
+- **Date:** 2026-11-23
+- **Topic:** `kadane`
+- **Note:** Maintain running best ending here and global max in a single O(n) pass handling all-negative arrays properly.
+
