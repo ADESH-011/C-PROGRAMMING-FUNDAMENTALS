@@ -2054,3 +2054,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/binary-search`
 - **Focus:** Applied concept comparison table review covering binary search lower/upper bounds.
 
+### Struct padding & alignment checks (header prototype contract)
+
+- **Date:** 2026-11-23
+- **Area:** `sys/structs`
+- **Focus:** Applied header prototype contract review covering struct padding & alignment checks.
+
