@@ -638,3 +638,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-09-strings-review`
 - **Note:** Documented walkthrough checklist for `CH-09-Strings` focusing on manual strlen, strcmp, and whitespace trimming and clean `-Wall -Wextra` builds.
 
+## Row-major matrix cache locality
+
+- **Date:** 2026-11-23
+- **Topic:** `row-major`
+- **Note:** Iterate 2D arrays outer-row then inner-column (`a[i][j]`) so sequential reads hit contiguous cache lines.
+
