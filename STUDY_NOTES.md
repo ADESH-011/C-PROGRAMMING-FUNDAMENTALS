@@ -2060,3 +2060,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied header prototype contract review covering struct padding & alignment checks.
 
+### Pointer const-correctness & arithmetic (dry-run trace example)
+
+- **Date:** 2026-11-23
+- **Area:** `sys/pointers`
+- **Focus:** Applied dry-run trace example review covering pointer const-correctness & arithmetic.
+
