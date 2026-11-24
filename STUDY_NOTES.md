@@ -650,3 +650,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `kadane`
 - **Note:** Maintain running best ending here and global max in a single O(n) pass handling all-negative arrays properly.
 
+## Deleting BST nodes with two children
+
+- **Date:** 2026-11-24
+- **Topic:** `bst-delete`
+- **Note:** Replace with the inorder successor value from the right subtree, then recursively remove that successor leaf.
+
