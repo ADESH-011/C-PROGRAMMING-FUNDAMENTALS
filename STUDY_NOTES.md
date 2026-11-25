@@ -656,3 +656,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `bst-delete`
 - **Note:** Replace with the inorder successor value from the right subtree, then recursively remove that successor leaf.
 
+## PROJECT-08 time and space complexity
+
+- **Date:** 2026-11-25
+- **Topic:** `project-08-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-08` (memory cleanup on early-return error paths).
+
