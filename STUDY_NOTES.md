@@ -2072,3 +2072,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/file-io`
 - **Focus:** Applied header prototype contract review covering buffered fread/fwrite error handling.
 
+### Array rotation & reversal (empty/single-element checks)
+
+- **Date:** 2026-11-27
+- **Area:** `dsa/arrays`
+- **Focus:** Applied empty/single-element checks review covering array rotation & reversal.
+
