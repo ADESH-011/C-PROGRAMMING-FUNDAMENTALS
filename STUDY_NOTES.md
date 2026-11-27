@@ -2066,3 +2066,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied dry-run trace example review covering pointer const-correctness & arithmetic.
 
+### Buffered fread/fwrite error handling (header prototype contract)
+
+- **Date:** 2026-11-27
+- **Area:** `sys/file-io`
+- **Focus:** Applied header prototype contract review covering buffered fread/fwrite error handling.
+
