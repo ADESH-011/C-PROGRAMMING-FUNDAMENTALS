@@ -2084,3 +2084,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/queue`
 - **Focus:** Applied readability notes review covering circular queue wraparound arithmetic.
 
+### Selection, insertion & merge sort traces (reference summary)
+
+- **Date:** 2026-11-27
+- **Area:** `dsa/sorting`
+- **Focus:** Applied reference summary review covering selection, insertion & merge sort traces.
+
