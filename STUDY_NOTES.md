@@ -2096,3 +2096,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied boundary test cases review covering clean -wall -wextra -wpedantic passes.
 
+### Struct padding & alignment checks (boundary test cases)
+
+- **Date:** 2026-11-27
+- **Area:** `sys/structs`
+- **Focus:** Applied boundary test cases review covering struct padding & alignment checks.
+
