@@ -2078,3 +2078,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/arrays`
 - **Focus:** Applied empty/single-element checks review covering array rotation & reversal.
 
+### Circular queue wraparound arithmetic (readability notes)
+
+- **Date:** 2026-11-27
+- **Area:** `dsa/queue`
+- **Focus:** Applied readability notes review covering circular queue wraparound arithmetic.
+
