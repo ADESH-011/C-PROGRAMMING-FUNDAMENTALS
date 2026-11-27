@@ -2090,3 +2090,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/sorting`
 - **Focus:** Applied reference summary review covering selection, insertion & merge sort traces.
 
+### Clean -Wall -Wextra -Wpedantic passes (boundary test cases)
+
+- **Date:** 2026-11-27
+- **Area:** `qa/warnings`
+- **Focus:** Applied boundary test cases review covering clean -wall -wextra -wpedantic passes.
+
