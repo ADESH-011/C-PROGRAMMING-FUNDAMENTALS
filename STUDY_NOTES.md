@@ -2102,3 +2102,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied boundary test cases review covering struct padding & alignment checks.
 
+### Heap allocation & cleanup path audits (undefined-behavior checklist)
+
+- **Date:** 2026-11-27
+- **Area:** `sys/malloc`
+- **Focus:** Applied undefined-behavior checklist review covering heap allocation & cleanup path audits.
+
