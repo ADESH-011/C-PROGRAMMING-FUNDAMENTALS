@@ -668,3 +668,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `cycle-detect`
 - **Note:** Advance slow by one step and fast by two steps; meeting inside the loop detects cycles without hash tables.
 
+## CH-03-Instructions common C pitfalls
+
+- **Date:** 2026-11-28
+- **Topic:** `ch-03-instructions-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-03-Instructions` regarding expression evaluation order and casting and how to diagnose them with `-g` and sanitizers.
+
