@@ -662,3 +662,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-08-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-08` (memory cleanup on early-return error paths).
 
+## Floyd cycle detection notes
+
+- **Date:** 2026-11-28
+- **Topic:** `cycle-detect`
+- **Note:** Advance slow by one step and fast by two steps; meeting inside the loop detects cycles without hash tables.
+
