@@ -674,3 +674,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-03-instructions-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-03-Instructions` regarding expression evaluation order and casting and how to diagnose them with `-g` and sanitizers.
 
+## Dispatch tables with function pointers
+
+- **Date:** 2026-12-03
+- **Topic:** `fn-pointers`
+- **Note:** Map CLI menu commands to handler function pointers for cleaner extensibility than long `if/else` ladders.
+
