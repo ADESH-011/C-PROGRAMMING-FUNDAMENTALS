@@ -680,3 +680,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `fn-pointers`
 - **Note:** Map CLI menu commands to handler function pointers for cleaner extensibility than long `if/else` ladders.
 
+## Short-circuit evaluation in guards
+
+- **Date:** 2026-12-04
+- **Topic:** `short-circuit`
+- **Note:** Place null-pointer and bounds checks left of `&&` so right-hand dereferences only run when safe.
+
