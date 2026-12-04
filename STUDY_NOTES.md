@@ -686,3 +686,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `short-circuit`
 - **Note:** Place null-pointer and bounds checks left of `&&` so right-hand dereferences only run when safe.
 
+## PROJECT-04 common C pitfalls
+
+- **Date:** 2026-12-04
+- **Topic:** `project-04-pitfalls`
+- **Note:** Captured common mistakes seen in `PROJECT-04` regarding bounds checking on array-backed storage and how to diagnose them with `-g` and sanitizers.
+
