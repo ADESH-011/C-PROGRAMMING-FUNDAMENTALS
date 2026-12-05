@@ -692,3 +692,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-04-pitfalls`
 - **Note:** Captured common mistakes seen in `PROJECT-04` regarding bounds checking on array-backed storage and how to diagnose them with `-g` and sanitizers.
 
+## PROJECT-04 edge-case checklist
+
+- **Date:** 2026-12-05
+- **Topic:** `project-04-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `PROJECT-04`: empty input, boundary lengths, and clean return codes.
+
