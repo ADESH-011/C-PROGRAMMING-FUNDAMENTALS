@@ -698,3 +698,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-04-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `PROJECT-04`: empty input, boundary lengths, and clean return codes.
 
+## CH-01-Intro review: hello-world I/O and exit codes
+
+- **Date:** 2026-12-05
+- **Topic:** `ch-01-intro-review`
+- **Note:** Documented walkthrough checklist for `CH-01-Intro` focusing on hello-world I/O and exit codes and clean `-Wall -Wextra` builds.
+
