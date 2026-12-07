@@ -704,3 +704,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-01-intro-review`
 - **Note:** Documented walkthrough checklist for `CH-01-Intro` focusing on hello-world I/O and exit codes and clean `-Wall -Wextra` builds.
 
+## Operator precedence in bitwise checks
+
+- **Date:** 2026-12-07
+- **Topic:** `precedence`
+- **Note:** Parenthesize `(flags & MASK) != 0` because `!=` binds tighter than bitwise `&`.
+
