@@ -722,3 +722,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `enum-names`
 - **Note:** Maintain parallel `static const char *` tables sized to an `ENUM_COUNT` sentinel for readable error logs.
 
+## PROJECT-02 common C pitfalls
+
+- **Date:** 2026-12-08
+- **Topic:** `project-02-pitfalls`
+- **Note:** Captured common mistakes seen in `PROJECT-02` regarding error handling on malformed user input and how to diagnose them with `-g` and sanitizers.
+
