@@ -716,3 +716,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-03-instructions-review`
 - **Note:** Documented walkthrough checklist for `CH-03-Instructions` focusing on expression evaluation order and casting and clean `-Wall -Wextra` builds.
 
+## String tables for enum debugging
+
+- **Date:** 2026-12-08
+- **Topic:** `enum-names`
+- **Note:** Maintain parallel `static const char *` tables sized to an `ENUM_COUNT` sentinel for readable error logs.
+
