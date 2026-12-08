@@ -710,3 +710,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `precedence`
 - **Note:** Parenthesize `(flags & MASK) != 0` because `!=` binds tighter than bitwise `&`.
 
+## CH-03-Instructions review: expression evaluation order and casting
+
+- **Date:** 2026-12-08
+- **Topic:** `ch-03-instructions-review`
+- **Note:** Documented walkthrough checklist for `CH-03-Instructions` focusing on expression evaluation order and casting and clean `-Wall -Wextra` builds.
+
