@@ -734,3 +734,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `null-term`
 - **Note:** Always allocate `len + 1` bytes for C strings and verify trailing `\0` after manual character writes.
 
+## Iterative Euclidean GCD algorithm
+
+- **Date:** 2026-12-10
+- **Topic:** `gcd-euclid`
+- **Note:** Compute `gcd(a, b)` using modulo swaps and guard `lcm = (a / gcd) * b` to limit overflow risk.
+
