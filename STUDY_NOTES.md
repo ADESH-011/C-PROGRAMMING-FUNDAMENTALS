@@ -728,3 +728,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-02-pitfalls`
 - **Note:** Captured common mistakes seen in `PROJECT-02` regarding error handling on malformed user input and how to diagnose them with `-g` and sanitizers.
 
+## Preserving the NUL terminator
+
+- **Date:** 2026-12-10
+- **Topic:** `null-term`
+- **Note:** Always allocate `len + 1` bytes for C strings and verify trailing `\0` after manual character writes.
+
