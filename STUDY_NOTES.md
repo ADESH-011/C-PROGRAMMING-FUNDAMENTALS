@@ -740,3 +740,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `gcd-euclid`
 - **Note:** Compute `gcd(a, b)` using modulo swaps and guard `lcm = (a / gcd) * b` to limit overflow risk.
 
+## Flattening nested conditionals
+
+- **Date:** 2026-12-11
+- **Topic:** `guard-clauses`
+- **Note:** Return early on invalid inputs to keep happy-path control flow aligned at one indentation level.
+
