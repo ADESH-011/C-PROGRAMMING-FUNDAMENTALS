@@ -758,3 +758,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-01-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-01` (CLI input validation and state transitions).
 
+## Why snprintf beats strncpy
+
+- **Date:** 2026-12-13
+- **Topic:** `strncpy-gotcha`
+- **Note:** Use `snprintf(dst, dst_sz, "%s", src)` because it guarantees NUL termination and reports truncation length.
+
