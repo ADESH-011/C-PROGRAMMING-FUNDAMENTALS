@@ -746,3 +746,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `guard-clauses`
 - **Note:** Return early on invalid inputs to keep happy-path control flow aligned at one indentation level.
 
+## PROJECT-09 review: test cases for boundary numeric inputs
+
+- **Date:** 2026-12-13
+- **Topic:** `project-09-review`
+- **Note:** Documented walkthrough checklist for `PROJECT-09` focusing on test cases for boundary numeric inputs and clean `-Wall -Wextra` builds.
+
