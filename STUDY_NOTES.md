@@ -752,3 +752,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-09-review`
 - **Note:** Documented walkthrough checklist for `PROJECT-09` focusing on test cases for boundary numeric inputs and clean `-Wall -Wextra` builds.
 
+## PROJECT-01 time and space complexity
+
+- **Date:** 2026-12-13
+- **Topic:** `project-01-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-01` (CLI input validation and state transitions).
+
