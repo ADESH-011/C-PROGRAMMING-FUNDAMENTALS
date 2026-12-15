@@ -764,3 +764,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `strncpy-gotcha`
 - **Note:** Use `snprintf(dst, dst_sz, "%s", src)` because it guarantees NUL termination and reports truncation length.
 
+## CH-10-Structures review: nested records and array-of-structs sorting
+
+- **Date:** 2026-12-15
+- **Topic:** `ch-10-structures-review`
+- **Note:** Documented walkthrough checklist for `CH-10-Structures` focusing on nested records and array-of-structs sorting and clean `-Wall -Wextra` builds.
+
