@@ -770,3 +770,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-10-structures-review`
 - **Note:** Documented walkthrough checklist for `CH-10-Structures` focusing on nested records and array-of-structs sorting and clean `-Wall -Wextra` builds.
 
+## PROJECT-05 edge-case checklist
+
+- **Date:** 2026-12-16
+- **Topic:** `project-05-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `PROJECT-05`: empty input, boundary lengths, and clean return codes.
+
