@@ -776,3 +776,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-05-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `PROJECT-05`: empty input, boundary lengths, and clean return codes.
 
+## Scaled pointer arithmetic rules
+
+- **Date:** 2026-12-17
+- **Topic:** `ptr-arithmetic`
+- **Note:** Adding `k` to `T *p` advances by `k * sizeof(T)` bytes; pointer subtraction is only valid within the same array.
+
