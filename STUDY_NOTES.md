@@ -782,3 +782,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ptr-arithmetic`
 - **Note:** Adding `k` to `T *p` advances by `k * sizeof(T)` bytes; pointer subtraction is only valid within the same array.
 
+## Packing boolean flags with bitmasks
+
+- **Date:** 2026-12-19
+- **Topic:** `bitwise-flags`
+- **Note:** Combine flags with `|`, test with `&`, clear with `&= ~mask`, and toggle with `^` using unsigned literals.
+
