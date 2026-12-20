@@ -788,3 +788,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `bitwise-flags`
 - **Note:** Combine flags with `|`, test with `&`, clear with `&= ~mask`, and toggle with `^` using unsigned literals.
 
+## Explicit signedness for char buffers
+
+- **Date:** 2026-12-20
+- **Topic:** `char-signedness`
+- **Note:** Treat raw binary bytes as `unsigned char` before indexing lookup tables or passing to `<ctype.h>` helpers.
+
