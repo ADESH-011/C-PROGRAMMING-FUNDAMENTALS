@@ -794,3 +794,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `char-signedness`
 - **Note:** Treat raw binary bytes as `unsigned char` before indexing lookup tables or passing to `<ctype.h>` helpers.
 
+## Single-owner memory lifecycle
+
+- **Date:** 2026-12-21
+- **Topic:** `ownership`
+- **Note:** Document which function allocates and which frees every heap object to eliminate double-free and leak bugs.
+
