@@ -806,3 +806,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-06-functions-pitfalls`
 - **Note:** Captured common mistakes seen in `CH-06-Functions` regarding modular header separation and prototypes and how to diagnose them with `-g` and sanitizers.
 
+## CH-06-Functions review: modular header separation and prototypes
+
+- **Date:** 2026-12-22
+- **Topic:** `ch-06-functions-review`
+- **Note:** Documented walkthrough checklist for `CH-06-Functions` focusing on modular header separation and prototypes and clean `-Wall -Wextra` builds.
+
