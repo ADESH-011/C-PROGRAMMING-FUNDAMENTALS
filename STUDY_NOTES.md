@@ -800,3 +800,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ownership`
 - **Note:** Document which function allocates and which frees every heap object to eliminate double-free and leak bugs.
 
+## CH-06-Functions common C pitfalls
+
+- **Date:** 2026-12-22
+- **Topic:** `ch-06-functions-pitfalls`
+- **Note:** Captured common mistakes seen in `CH-06-Functions` regarding modular header separation and prototypes and how to diagnose them with `-g` and sanitizers.
+
