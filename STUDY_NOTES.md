@@ -818,3 +818,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-11-file-io-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-11-File-IO`: empty input, boundary lengths, and clean return codes.
 
+## PROJECT-01 common C pitfalls
+
+- **Date:** 2026-12-23
+- **Topic:** `project-01-pitfalls`
+- **Note:** Captured common mistakes seen in `PROJECT-01` regarding CLI input validation and state transitions and how to diagnose them with `-g` and sanitizers.
+
