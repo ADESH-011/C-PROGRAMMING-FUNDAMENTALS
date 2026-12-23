@@ -812,3 +812,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-06-functions-review`
 - **Note:** Documented walkthrough checklist for `CH-06-Functions` focusing on modular header separation and prototypes and clean `-Wall -Wextra` builds.
 
+## CH-11-File-IO edge-case checklist
+
+- **Date:** 2026-12-23
+- **Topic:** `ch-11-file-io-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-11-File-IO`: empty input, boundary lengths, and clean return codes.
+
