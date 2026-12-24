@@ -824,3 +824,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `project-01-pitfalls`
 - **Note:** Captured common mistakes seen in `PROJECT-01` regarding CLI input validation and state transitions and how to diagnose them with `-g` and sanitizers.
 
+## CH-02-Variables edge-case checklist
+
+- **Date:** 2026-12-24
+- **Topic:** `ch-02-variables-edges`
+- **Note:** Recorded edge cases to verify when compiling and running `CH-02-Variables`: empty input, boundary lengths, and clean return codes.
+
