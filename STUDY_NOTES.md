@@ -2156,3 +2156,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/matrix`
 - **Focus:** Applied undefined-behavior checklist review covering 2d matrix transpose & boundary walk.
 
+### Pointer const-correctness & arithmetic (time/space analysis)
+
+- **Date:** 2026-12-26
+- **Area:** `sys/pointers`
+- **Focus:** Applied time/space analysis review covering pointer const-correctness & arithmetic.
+
