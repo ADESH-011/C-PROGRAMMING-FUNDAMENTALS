@@ -2168,3 +2168,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `qa/warnings`
 - **Focus:** Applied header prototype contract review covering clean -wall -wextra -wpedantic passes.
 
+### Bitmask flag extraction & shifting (undefined-behavior checklist)
+
+- **Date:** 2026-12-26
+- **Area:** `sys/bitwise`
+- **Focus:** Applied undefined-behavior checklist review covering bitmask flag extraction & shifting.
+
