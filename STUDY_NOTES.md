@@ -2138,3 +2138,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `dsa/strings`
 - **Focus:** Applied time/space analysis review covering in-place string reversal & trimming.
 
+### Singly linked list pointer updates (boundary test cases)
+
+- **Date:** 2026-12-26
+- **Area:** `dsa/linked-list`
+- **Focus:** Applied boundary test cases review covering singly linked list pointer updates.
+
