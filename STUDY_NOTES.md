@@ -2162,3 +2162,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/pointers`
 - **Focus:** Applied time/space analysis review covering pointer const-correctness & arithmetic.
 
+### Clean -Wall -Wextra -Wpedantic passes (header prototype contract)
+
+- **Date:** 2026-12-26
+- **Area:** `qa/warnings`
+- **Focus:** Applied header prototype contract review covering clean -wall -wextra -wpedantic passes.
+
