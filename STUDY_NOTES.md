@@ -2126,3 +2126,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/bitwise`
 - **Focus:** Applied helper extraction notes review covering bitmask flag extraction & shifting.
 
+### Selection, insertion & merge sort traces (time/space analysis)
+
+- **Date:** 2026-12-26
+- **Area:** `dsa/sorting`
+- **Focus:** Applied time/space analysis review covering selection, insertion & merge sort traces.
+
