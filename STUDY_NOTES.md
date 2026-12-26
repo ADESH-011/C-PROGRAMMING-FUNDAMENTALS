@@ -2120,3 +2120,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/structs`
 - **Focus:** Applied readability notes review covering struct padding & alignment checks.
 
+### Bitmask flag extraction & shifting (helper extraction notes)
+
+- **Date:** 2026-12-26
+- **Area:** `sys/bitwise`
+- **Focus:** Applied helper extraction notes review covering bitmask flag extraction & shifting.
+
