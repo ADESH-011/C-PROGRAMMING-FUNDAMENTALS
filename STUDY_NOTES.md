@@ -2108,3 +2108,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Area:** `sys/malloc`
 - **Focus:** Applied undefined-behavior checklist review covering heap allocation & cleanup path audits.
 
+### 2D matrix transpose & boundary walk (boundary test cases)
+
+- **Date:** 2026-12-26
+- **Area:** `dsa/matrix`
+- **Focus:** Applied boundary test cases review covering 2d matrix transpose & boundary walk.
+
