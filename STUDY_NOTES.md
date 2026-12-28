@@ -836,3 +836,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-11-file-io-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-11-File-IO` (line counting and CSV record parsing).
 
+## CH-05-Loops review: nested pattern loops and termination proofs
+
+- **Date:** 2026-12-28
+- **Topic:** `ch-05-loops-review`
+- **Note:** Documented walkthrough checklist for `CH-05-Loops` focusing on nested pattern loops and termination proofs and clean `-Wall -Wextra` builds.
+
