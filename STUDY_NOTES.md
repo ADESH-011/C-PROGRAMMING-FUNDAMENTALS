@@ -830,3 +830,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-02-variables-edges`
 - **Note:** Recorded edge cases to verify when compiling and running `CH-02-Variables`: empty input, boundary lengths, and clean return codes.
 
+## CH-11-File-IO time and space complexity
+
+- **Date:** 2026-12-28
+- **Topic:** `ch-11-file-io-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-11-File-IO` (line counting and CSV record parsing).
+
