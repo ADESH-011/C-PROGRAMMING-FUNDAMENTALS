@@ -842,3 +842,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-05-loops-review`
 - **Note:** Documented walkthrough checklist for `CH-05-Loops` focusing on nested pattern loops and termination proofs and clean `-Wall -Wextra` builds.
 
+## Heap audit checklist
+
+- **Date:** 2026-12-29
+- **Topic:** `valgrind-check`
+- **Note:** Verify zero definitely-lost bytes, zero invalid reads, and zero uninitialized conditional jumps under Valgrind.
+
