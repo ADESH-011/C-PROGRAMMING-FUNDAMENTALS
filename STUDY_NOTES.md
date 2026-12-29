@@ -854,3 +854,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `ch-06-functions-complexity`
 - **Note:** Noted expected runtime and memory characteristics across core functions in `CH-06-Functions` (modular header separation and prototypes).
 
+## PROJECT-09 time and space complexity
+
+- **Date:** 2026-12-29
+- **Topic:** `project-09-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `PROJECT-09` (test cases for boundary numeric inputs).
+
