@@ -848,3 +848,9 @@ Incremental practice notes covering chapters `CH-01-Intro` through `CH-12-Dynami
 - **Topic:** `valgrind-check`
 - **Note:** Verify zero definitely-lost bytes, zero invalid reads, and zero uninitialized conditional jumps under Valgrind.
 
+## CH-06-Functions time and space complexity
+
+- **Date:** 2026-12-29
+- **Topic:** `ch-06-functions-complexity`
+- **Note:** Noted expected runtime and memory characteristics across core functions in `CH-06-Functions` (modular header separation and prototypes).
+
